@@ -1,0 +1,12 @@
+# Source docx kept local (large binary, public repo)
+docs/*.docx
+
+# Python
+__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
