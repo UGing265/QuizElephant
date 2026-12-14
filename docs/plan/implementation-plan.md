@@ -13,13 +13,15 @@ Spec: `docs/project-overview.md` · Design: `docs/design-guidelines.md` · Kiế
 
 ## Phase 1 — Chuyển docx → JSON
 
-- [ ] Viết `tools/convert-docx-to-questions-json.py` theo các bước trong kiến trúc
-- [ ] Tách 2 môn VNR202 / HCM202 theo marker
-- [ ] Xử lý: đa đáp án, ghi chú sau `*`, chương theo màu nền (VNR), bỏ trùng trong từng môn
-- [ ] In báo cáo: số câu mỗi môn/chương, số câu bị loại/trùng, câu trùng nội dung nhưng khác đáp án
-- [ ] Sinh `data/vnr202-questions.json`, `data/hcm202-questions.json`; kiểm tra ngẫu nhiên ~10 câu mỗi môn so với docx
+- [x] Viết `tools/convert-docx-to-questions-json.py` theo các bước trong kiến trúc
+- [x] Tách 2 môn VNR202 / HCM202 theo marker
+- [x] Xử lý: đa đáp án, ghi chú sau `*`, chương theo màu nền (VNR), bỏ trùng trong từng môn
+- [x] In báo cáo: số câu mỗi môn/chương, số câu bị loại/trùng, câu trùng nội dung nhưng khác đáp án
+- [x] Sinh `data/vnr202-questions.json`, `data/hcm202-questions.json`; kiểm tra ngẫu nhiên ~10 câu mỗi môn so với docx
 
-- [ ] `tools/answer-overrides.json` với 9 câu đáp án mâu thuẫn (xem `data-quality-report.md`)
+- [ ] `tools/answer-overrides.json` với 8 câu đáp án mâu thuẫn (xem `data-quality-report.md`; HCM Q276 tự giải = A)
+
+**Kết quả thực tế**: VNR 478, HCM 419 (đã trừ 4+4 câu đáp án mâu thuẫn chờ chốt).
 
 **Xong khi**: VNR ≈ 482, HCM = 423, không câu nào có `answers` rỗng, không câu HCM lọt vào VNR và ngược lại.
 

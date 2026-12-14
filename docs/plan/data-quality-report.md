@@ -11,10 +11,10 @@ Nguồn: `docs/Bản sao của TỔNG HỢP KÌ 9 (1).docx`. Script phân tích 
 | Số bản sao mỗi câu | 1 (48 câu), 2 (235), 3 (200) | đúng 2 (toàn bộ) |
 | Câu nhiều đáp án | 5 | 2 |
 | Câu không có màu chương | 70 | 423 (HCM không chia chương) |
-| Đáp án mâu thuẫn giữa các bản sao | **4** | **5** |
-| Gần trùng (khác chữ, cùng câu) — giữ cả 2 | 3 | 0 |
+| Đáp án mâu thuẫn giữa các bản sao | **4** | **4** (+ Q276 tự giải = A) |
+| Gần trùng (khác chữ, cùng câu) — giữ cả 2 | 3 (script chỉ liệt kê 2 cặp ≥ 0.98; Q312/Q421 giống ~0.97 vì phương án khác chữ "có động lực"/"đó là động lực" → giữ riêng, id 308 và 417) | 0 |
 | Lỗi / không dùng được | 1 | 1 (lấy được từ bản còn lại) |
-| **Dự kiến sau xử lý** | **~482** | **423** |
+| **Kết quả script (chưa có override)** | **478** (loại 4 mâu thuẫn + Q54 + 3 dòng chú thích) | **419** (loại 4 mâu thuẫn) |
 
 Tiêu đề `HCM 202 – CÂU HỎI TRẮC NGHIỆM` đã có trong docx → tách môn theo tiêu đề được.
 
