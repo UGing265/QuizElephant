@@ -9,7 +9,8 @@ QuizElephant/
 ├── index.html                          # 1 trang, đổi màn bằng JS (home / quiz / grid / result)
 ├── css/
 │   ├── theme-tokens.css                # M3 color tokens light/dark
-│   └── app-styles.css                  # layout + component
+│   ├── app-styles.css                  # layout + component dùng chung
+│   └── quiz-components.css             # câu hỏi, phương án, lưới, kết quả
 ├── js/
 │   ├── main.js                         # khởi động, điều hướng màn
 │   ├── question-bank-loader.js         # fetch data/questions.json
@@ -136,3 +137,15 @@ Random dùng `crypto.getRandomValues` (đều hơn `Math.random`).
 ## Deploy
 
 GitHub Pages từ nhánh `main`, thư mục gốc. Không build. Mở local cần server tĩnh (vì `fetch` JSON không chạy với `file://`): `npx serve .` hoặc VS Code Live Server.
+
+## Cách chạy local
+
+`fetch` JSON không chạy với `file://` → cần server tĩnh (chạy ở thư mục gốc repo):
+
+```
+npx --yes serve -l 5173 .        # hoặc: python -m http.server 5173
+```
+
+Mở `http://localhost:5173/`. Mọi đường dẫn trong code là tương đối nên chạy được cả dưới subpath GitHub Pages.
+
+Test logic thuần (không cần cài gì): `npm test` hoặc `node --test tests/*.test.mjs`. (`package.json` chỉ có `"type": "module"` để Node đọc được `js/*.js`; Node 24 không nhận `node --test tests/`.)

@@ -4,11 +4,11 @@ Spec: `docs/project-overview.md` · Design: `docs/design-guidelines.md` · Kiế
 
 | # | Phase | Status |
 |---|---|---|
-| 1 | Chuyển docx → JSON | ⬜ |
-| 2 | Khung trang + theme M3 | ⬜ |
-| 3 | F1 Luyện tập: màn làm bài | ⬜ |
-| 4 | F1 Luyện tập: lưới tổng quan + lưu tiến độ | ⬜ |
-| 5 | F2 Đề ngẫu nhiên 50 câu | ⬜ |
+| 1 | Chuyển docx → JSON | ✅ |
+| 2 | Khung trang + theme M3 | ✅ |
+| 3 | F1 Luyện tập: màn làm bài | ✅ |
+| 4 | F1 Luyện tập: lưới tổng quan + lưu tiến độ | ✅ |
+| 5 | F2 Đề ngẫu nhiên 50 câu | ✅ |
 | 6 | Kiểm thử + deploy GitHub Pages | ⬜ |
 
 ## Phase 1 — Chuyển docx → JSON
@@ -27,33 +27,33 @@ Spec: `docs/project-overview.md` · Design: `docs/design-guidelines.md` · Kiế
 
 ## Phase 2 — Khung trang + theme
 
-- [ ] `index.html` với 4 vùng màn: home / quiz / grid / result
-- [ ] `css/theme-tokens.css` (light + dark), `css/app-styles.css`
-- [ ] Home: chọn môn (VNR202 / HCM202, segmented button M3) + 2 nút **Luyện tập**, **Tạo đề 50 câu**
-- [ ] `question-bank-loader.js`, báo lỗi rõ khi không tải được JSON
+- [x] `index.html` với 4 vùng màn: home / quiz / grid / result
+- [x] `css/theme-tokens.css` (light + dark), `css/app-styles.css`
+- [x] Home: chọn môn (VNR202 / HCM202, segmented button M3) + 2 nút **Luyện tập**, **Tạo đề 50 câu**
+- [x] `question-bank-loader.js`, báo lỗi rõ khi không tải được JSON
 
 ## Phase 3 — Màn làm bài
 
-- [ ] Render câu, phương án, thanh tiến độ, chip chương
-- [ ] Chọn → tô đúng/sai ngay + icon, khóa câu
-- [ ] Câu nhiều đáp án: chọn nhiều + nút **Kiểm tra**
-- [ ] Nút ←/→ + phím tắt, disabled ở đầu/cuối
+- [x] Render câu, phương án, thanh tiến độ, chip chương
+- [x] Chọn → tô đúng/sai ngay + icon, khóa câu
+- [x] Câu nhiều đáp án: chọn nhiều + nút **Kiểm tra**
+- [x] Nút ←/→ + phím tắt, disabled ở đầu/cuối
 
 ## Phase 4 — Lưới tổng quan + lưu tiến độ
 
-- [ ] Filter chip lọc chương (chỉ VNR), không mất kết quả khi đổi
-- [ ] Lưới số câu: chưa làm / đúng / sai / đang xem
-- [ ] Bấm ô → nhảy tới câu
-- [ ] Lưu/khôi phục `localStorage`, nút **Làm lại** có dialog xác nhận
+- [x] Filter chip lọc chương (chỉ VNR), không mất kết quả khi đổi
+- [x] Lưới số câu: chưa làm / đúng / sai / đang xem
+- [x] Bấm ô → nhảy tới câu
+- [x] Lưu/khôi phục `localStorage`, nút **Làm lại** có dialog xác nhận
 
 ## Phase 5 — Đề 50 câu
 
-- [ ] `exam-generator.js`: lọc → bỏ trùng → phân bổ theo chương → Fisher–Yates → xáo phương án
-- [ ] Dùng lại màn làm bài + lưới (mode `exam`): ẩn đúng/sai, cho đổi đáp án, lưới chỉ đã chọn/chưa chọn
-- [ ] Đồng hồ đếm lên từ `startedAt` (tải lại trang không reset)
-- [ ] **Nộp bài** (dialog báo số câu chưa làm) → màn kết quả: điểm, %, thời gian, danh sách câu sai
-- [ ] Sau nộp: xem lại từng câu có tô đúng/sai
-- [ ] **Tạo đề mới**
+- [x] `exam-generator.js`: lọc → bỏ trùng → phân bổ theo chương → Fisher–Yates → xáo phương án
+- [x] Dùng lại màn làm bài + lưới (mode `exam`): ẩn đúng/sai, cho đổi đáp án, lưới chỉ đã chọn/chưa chọn
+- [x] Đồng hồ đếm lên từ `startedAt` (tải lại trang không reset)
+- [x] **Nộp bài** (dialog báo số câu chưa làm) → màn kết quả: điểm, %, thời gian, danh sách câu sai
+- [x] Sau nộp: xem lại từng câu có tô đúng/sai
+- [x] **Tạo đề mới**
 
 ## Phase 6 — Kiểm thử + deploy
 
