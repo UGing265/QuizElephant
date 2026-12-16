@@ -10,6 +10,7 @@ right column = answer letter(s) on the same line as the question start, sometime
 answer letters is kept verbatim as the question's `note` (shown after answering). Each card becomes its own question: NO dedupe/merge with
 the docx source (sources stay separate, user decision).
 """
+import difflib
 import json
 import re
 import sys
@@ -26,6 +27,7 @@ WARNINGS = ROOT / "tools" / "quizlet-question-warnings.json"
 WARNINGS_TXT = ROOT / "docs" / "plan" / "hcm202-quizlet-flagged-questions.txt"
 
 COLUMN_SPLIT_X = 265
+PARAGRAPH_GAP = 24  # line pitch is ~20pt; a bigger gap means an empty line between paragraphs
 HEADER_Y, FOOTER_Y = 30, 760
 # right-column line that starts a card: answer letters, optional trailing "(...)" note
 ANSWER_RE = re.compile(r"^([A-Ea-e](?:\s*[,;&]?\s*[A-Ea-e])*)\.?\s*(\(.*)?$")
@@ -34,6 +36,10 @@ OPTION_RE = re.compile(r"(?:^|\s)([A-Ea-e])[.)]\s")
 OPTION_LOOSE_RE = re.compile(r"(?:^|\s)([A-E])(?:[.)]\s?|\s)")
 CYRILLIC_LOOKALIKES = str.maketrans("АВСЕ", "ABCE")  # source mixes Cyrillic letters into labels
 # author watermarks inside question stems: "(NHUNG HOÀNG)" and a phone number "(xxx-xxx-xxxx)"
+ALT_PREFIX_RE = re.compile(r"^((Kiểu hỏi khác|Câu hỏi khác)\s*[:;]\s*)+", re.I)
+# bold spans in the right column = the answer of a "Kiểu hỏi khác" alternate question
+BOLD_ON, BOLD_OFF = "\x02", "\x03"
+strip_bold = lambda s: s.replace(BOLD_ON, "").replace(BOLD_OFF, "")  # noqa: E731
 SOURCE_TAG_RE = re.compile(r"\(\s*NHUNG\s+HOÀNG\s*\)|\(\s*\d{3}-\s*\d{3}-\s*\d{4}\s*\)", re.I)
 
 
@@ -46,8 +52,10 @@ def read_lines(pdf_path):
         for pi, page in enumerate(doc):
             for block in page.get_text("dict")["blocks"]:
                 for line in block.get("lines", []):
-                    text = "".join(s["text"] for s in line["spans"]).strip()
                     x0, y0 = line["bbox"][0], line["bbox"][1]
+                    bold = lambda sp: x0 >= COLUMN_SPLIT_X and sp["flags"] & 16 and sp["text"].strip()  # noqa: E731
+                    text = "".join(BOLD_ON + sp["text"] + BOLD_OFF if bold(sp) else sp["text"]
+                                   for sp in line["spans"]).strip()
                     if text and HEADER_Y <= y0 <= FOOTER_Y:
                         lines.append((pi, round(y0), round(x0), text))
     lines.sort()
@@ -60,7 +68,7 @@ def split_cards(lines):
     right = [l for l in lines if l[2] >= COLUMN_SPLIT_X]
     anchors = []
     for pi, y, x, text in lines:
-        m = ANSWER_RE.match(text) if x >= COLUMN_SPLIT_X else None
+        m = ANSWER_RE.match(strip_bold(text)) if x >= COLUMN_SPLIT_X else None
         if m:
             anchors.append(((pi, y), m.group(1), (m.group(2) or "").strip()))
     # page 0 has title/rating lines above the first card: drop left lines before first anchor
@@ -69,8 +77,14 @@ def split_cards(lines):
         end = anchors[i + 1][0] if i + 1 < len(anchors) else (10**9, 0)
         body = [l[3] for l in left if pos <= (l[0], l[1]) < end]
         # right-column text after the answer letters (e.g. "Kiểu hỏi khác") = note
-        more = [l[3] for l in right if pos < (l[0], l[1]) < end]
-        extra = " ".join([extra] + more).strip()
+        # a blank line in the print (gap > 1 line) = paragraph break, kept as "\n"
+        parts, prev = [extra], pos
+        for l in (r for r in right if pos < (r[0], r[1]) < end):
+            new_para = l[0] == prev[0] and l[1] - prev[1] > PARAGRAPH_GAP
+            bullet = re.match(r"^\W*[-+•]\s", strip_bold(l[3]))  # "- ..." list item starts a new line
+            parts.append(("\n" if new_para or bullet else " ") + l[3])
+            prev = (l[0], l[1])
+        extra = "".join(parts).strip()
         cards.append(dict(pos=pos, letters=letters, extra=extra, body=" ".join(body)))
     return cards
 
@@ -87,7 +101,7 @@ def option_marks(body, regex):
 
 def parse_card(card):
     """Return (question dict, None) or (None, reason)."""
-    body = re.sub(r"\s+", " ", card["body"]).strip().translate(CYRILLIC_LOOKALIKES)
+    body = re.sub(r"\s+", " ", strip_bold(card["body"])).strip().translate(CYRILLIC_LOOKALIKES)
     seq = option_marks(body, OPTION_RE)
     if len(seq) < 4:  # source typo? retry loosely, keep whichever finds more options
         loose = option_marks(body, OPTION_LOOSE_RE)
@@ -105,10 +119,52 @@ def parse_card(card):
     answers = [ord(c) - ord("A") for c in letters]
     if any(a >= len(options) for a in answers):
         return None, "answer %s not in %d options" % ("".join(letters), len(options))
-    note = re.sub(r"\s+", " ", card["extra"]).strip() or None
+    note = re.sub(r" *\n *", "\n", re.sub(r"[ \t]+", " ", card["extra"])).strip() or None
     if note and note.startswith("(") and note.endswith(")"):
         note = note[1:-1].strip()
+    if note:
+        note = format_alternate_question(note, [options[a] for a in answers])
     return dict(chapter=None, text=stem, options=options, answers=answers, note=note), None
+
+
+def format_alternate_question(note, card_answers):
+    """A note holding another phrasing ("Kiểu hỏi khác: ... A. .. B. ..") gets one option per line
+    plus its answer = the option(s) printed in bold in the source. No bold -> fall back to the option
+    matching the card's own answer text, labelled as inferred. Other notes: plain text."""
+    plain = strip_bold(note)
+    seq = option_marks(plain, OPTION_RE)
+    if len(seq) < 2:  # no options: just put each listed question on its own line
+        m = ALT_PREFIX_RE.match(plain)
+        return "Kiểu hỏi khác:\n" + plain[m.end():] if m else plain
+    # map plain-text offsets back to the marked note to see which option spans contain bold text
+    bold_at, on = [], False  # bold_at[k] = is plain[k] bold
+    for ch in note:
+        if ch in (BOLD_ON, BOLD_OFF):
+            on = ch == BOLD_ON
+        else:
+            bold_at.append(on)
+    stem = ALT_PREFIX_RE.sub("", plain[: seq[0].start()].strip())
+    opts, hits = [], []
+    for i, m in enumerate(seq):
+        end = seq[i + 1].start() if i + 1 < len(seq) else len(plain)
+        opts.append(plain[m.end():end].replace("\n", " ").strip().rstrip(")"))
+        if any(bold_at[m.start():end]):
+            hits.append(i)
+    lines = ["Kiểu hỏi khác:", stem] + ["%s. %s" % ("ABCDE"[i], o) for i, o in enumerate(opts)]
+    label = "→ Đáp án: "
+    if not hits:
+        norm = lambda t: re.sub(r"\W+", " ", t.lower()).strip()  # noqa: E731
+        for ans in card_answers:
+            score, idx = max((difflib.SequenceMatcher(None, norm(ans), norm(o)).ratio(), k) for k, o in enumerate(opts))
+            if score >= 0.75:
+                hits.append(idx)
+        hits = sorted(set(hits)) if len(hits) == len(card_answers) else []
+        label = "→ Đáp án (nguồn không in đậm, suy theo đáp án câu gốc): "
+    if hits:
+        lines.append(label + ", ".join("%s. %s" % ("ABCDE"[i], opts[i]) for i in hits))
+    else:
+        lines.append("→ Nguồn không ghi đáp án cho kiểu hỏi này.")
+    return "\n".join(lines)
 
 
 def apply_warnings(questions):

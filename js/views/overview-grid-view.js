@@ -1,5 +1,5 @@
 // Overview grid: every question number coloured by status; tap to jump.
-import { h, iconButton, clear } from './dom-helpers.js';
+import { h, mount, iconButton, clear } from './dom-helpers.js';
 
 const LABEL = { correct: 'đúng', wrong: 'sai', selected: 'đã chọn', unanswered: 'chưa làm' };
 const MARK = { correct: '✓', wrong: '✗' };
@@ -7,7 +7,7 @@ const MARK = { correct: '✓', wrong: '✗' };
 /** vm: { cells:[{number,status,current}], done, total, mode, submitted, legend:[status] } ; a: { onBack, onJump(i), onSubmit } */
 export function renderGridView(root, vm, a) {
   clear(root);
-  root.append(
+  mount(root,
     h('header', { class: 'topbar' },
       iconButton('arrow_back', 'Quay lại câu hỏi', a.onBack),
       h('h1', { class: 'topbar-title' }, 'Tổng quan')),

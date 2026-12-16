@@ -1,5 +1,5 @@
 // Question screen (practice + exam). Pure render from a view-model; no state kept here.
-import { h, icon, iconButton, clear } from './dom-helpers.js';
+import { h, mount, icon, iconButton, clear } from './dom-helpers.js';
 
 const LETTERS = 'ABCDEF';
 
@@ -21,6 +21,13 @@ function optionButton(vm, a, orig, pos) {
     h('span', { class: 'option-letter' }, `${LETTERS[pos]}.`),
     h('span', { class: 'option-text' }, vm.question.options[orig], h('span', { class: 'sr-only' }, spoken)),
     mark ? h('span', { class: 'option-mark' }, icon(mark)) : null);
+}
+
+/** "!" badge for a flagged source problem (question text unchanged). Red note shows on hover,
+ *  keyboard focus or tap (a tap focuses the button on touch screens). */
+function warningBadge(text) {
+  return h('button', { type: 'button', class: 'q-flag', 'aria-label': `Lưu ý: ${text}` },
+    '!', h('span', { class: 'q-tip', role: 'tooltip' }, `Lưu ý: ${text}`));
 }
 
 function chipRow(chips, onFilter) {
@@ -47,15 +54,13 @@ function centerAction(vm, a) {
 export function renderQuestionView(root, vm, a) {
   clear(root);
   const q = vm.question;
-  root.append(
+  mount(root,
     header(vm, a),
     h('div', { class: 'progress', role: 'progressbar', 'aria-valuemin': 1, 'aria-valuemax': vm.total, 'aria-valuenow': vm.number },
       h('div', { class: 'progress-bar', style: `width:${(vm.number / vm.total) * 100}%` })),
     vm.chips ? chipRow(vm.chips, a.onFilter) : null,
     h('article', { class: 'card' },
-      h('p', { class: 'q-text' }, q.warning ? h('span', { class: 'q-flag', 'aria-hidden': 'true' }, '* ') : null, q.text),
-      // flagged source problem: shown up front so the reader stays cautious (text itself is unchanged)
-      q.warning ? h('p', { class: 'q-warning' }, `* Lưu ý: ${q.warning}`) : null,
+      h('p', { class: 'q-text' }, q.warning ? warningBadge(q.warning) : null, q.text),
       vm.multi ? h('p', { class: 'hint' }, 'Câu có nhiều đáp án đúng: chọn tất cả đáp án đúng.') : null,
       h('div', { class: 'options', role: 'group', 'aria-label': 'Phương án' }, vm.order.map((orig, pos) => optionButton(vm, a, orig, pos))),
       vm.canCheck ? h('div', { class: 'card-actions' },

@@ -9,6 +9,7 @@
   --md-sys-color-secondary-container: #e8def8;
   --md-sys-color-on-secondary-container: #1d192b;
   --md-sys-color-error: #b3261e;
+  --md-sys-color-on-error: #ffffff;
   --md-sys-color-error-container: #f9dedc;
   --md-sys-color-on-error-container: #410e0b;
   --md-sys-color-success: #386a20;
@@ -36,6 +37,7 @@
     --md-sys-color-secondary-container: #4a4458;
     --md-sys-color-on-secondary-container: #e8def8;
     --md-sys-color-error: #f2b8b5;
+    --md-sys-color-on-error: #601410;
     --md-sys-color-error-container: #8c1d18;
     --md-sys-color-on-error-container: #f9dedc;
     --md-sys-color-success: #9dd67d;

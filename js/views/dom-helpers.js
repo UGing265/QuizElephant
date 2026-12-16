@@ -23,3 +23,6 @@ export const iconButton = (name, label, onclick, extra = {}) =>
   h('button', { type: 'button', class: `icon-btn ${extra.tonal ? 'tonal' : ''}`, 'aria-label': label, title: label, onclick, disabled: extra.disabled }, icon(name));
 
 export const clear = (el) => el.replaceChildren();
+
+/** Append children to root, skipping null/false (Element.append would render them as the text "null"). */
+export const mount = (root, ...nodes) => root.append(...nodes.flat(Infinity).filter((n) => n != null && n !== false));

@@ -1,13 +1,24 @@
 /* Question card, options, overview grid, result screen. */
 .card { background: var(--md-sys-color-surface-container); border-radius: var(--md-sys-shape-corner-medium); padding: 16px; }
-.q-text { font: 500 16px/24px Roboto, sans-serif; margin-bottom: 16px; overflow-wrap: anywhere; }
-.hint { color: var(--md-sys-color-on-surface-variant); font: 500 12px/16px Roboto, sans-serif; margin: -8px 0 12px; }
-.q-flag { color: var(--md-sys-color-error); font-weight: 500; }
-.q-warning { margin: -8px 0 12px; padding: 8px 12px; border-radius: var(--md-sys-shape-corner-small); background: var(--md-sys-color-error-container); color: var(--md-sys-color-on-error-container); font-size: 13px; line-height: 18px; }
+.q-text { position: relative; font: 500 20px/30px Roboto, sans-serif; margin-bottom: 16px; overflow-wrap: anywhere; }
+/* "!" warning badge: red tooltip on hover / focus / tap */
+.q-flag {
+  position: relative; display: inline-flex; align-items: center; justify-content: center; vertical-align: 2px;
+  width: 26px; height: 26px; margin-right: 8px; padding: 0; border: 0; border-radius: 50%; cursor: help;
+  background: var(--md-sys-color-error); color: var(--md-sys-color-on-error); font: 700 16px/1 Roboto, sans-serif;
+}
+.q-tip {
+  display: none; position: absolute; left: 0; top: calc(100% + 8px); z-index: 10; width: max-content; max-width: min(420px, 80vw);
+  padding: 10px 14px; border-radius: var(--md-sys-shape-corner-small); text-align: left; white-space: normal;
+  background: var(--md-sys-color-error-container); color: var(--md-sys-color-on-error-container);
+  font: 400 15px/22px Roboto, sans-serif; box-shadow: 0 4px 12px rgb(0 0 0 / .3);
+}
+.q-flag:hover .q-tip, .q-flag:focus .q-tip { display: block; }
+.hint { color: var(--md-sys-color-on-surface-variant); font: 500 14px/20px Roboto, sans-serif; margin: -8px 0 12px; }
 .options { display: flex; flex-direction: column; gap: 8px; }
 .option {
   display: flex; align-items: center; gap: 12px; width: 100%; min-height: 48px; padding: 12px 16px;
-  text-align: left; cursor: pointer; font: 400 16px/24px Roboto, sans-serif;
+  text-align: left; cursor: pointer; font: 400 18px/28px Roboto, sans-serif;
   background: transparent; color: var(--md-sys-color-on-surface);
   border: 1px solid var(--md-sys-color-outline); border-radius: var(--md-sys-shape-corner-medium);
 }
@@ -21,16 +32,16 @@
 .option[data-state="correct"] .option-mark { color: var(--md-sys-color-success); }
 .option[data-state="wrong"] .option-mark { color: var(--md-sys-color-error); }
 .card-actions { margin-top: 16px; display: flex; justify-content: flex-end; }
-.note { margin-top: 16px; padding: 12px; border-radius: var(--md-sys-shape-corner-small); background: var(--md-sys-color-secondary-container); color: var(--md-sys-color-on-secondary-container); font-size: 14px; line-height: 20px; }
+.note { margin-top: 16px; white-space: pre-line; padding: 12px; border-radius: var(--md-sys-shape-corner-small); background: var(--md-sys-color-secondary-container); color: var(--md-sys-color-on-secondary-container); font-size: 16px; line-height: 24px; }
 .nav-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 16px; }
 .nav-row .center { flex: 1; display: flex; justify-content: center; }
 
 /* Overview grid */
 .legend { display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 12px; color: var(--md-sys-color-on-surface-variant); margin: 8px 0 16px; }
 .legend i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; border: 1px solid var(--md-sys-color-outline); vertical-align: -1px; margin-right: 4px; }
-.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(48px, 1fr)); gap: 8px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(56px, 1fr)); gap: 8px; }
 .grid-cell {
-  position: relative; min-width: 48px; min-height: 48px; cursor: pointer; padding: 0;
+  position: relative; min-width: 56px; min-height: 56px; cursor: pointer; padding: 0; font-size: 16px;
   font: 500 12px/16px Roboto, sans-serif; color: var(--md-sys-color-on-surface);
   background: transparent; border: 1px solid var(--md-sys-color-outline); border-radius: var(--md-sys-shape-corner-small);
 }
