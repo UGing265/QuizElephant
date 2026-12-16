@@ -24,6 +24,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from docx_question_parser import normalize, parse_docx  # noqa: E402
+from docx_question_warnings import apply_docx_warnings  # noqa: E402
 
 DOCX = ROOT / "docs" / "Bản sao của TỔNG HỢP KÌ 9 (1).docx"
 OVERRIDES = ROOT / "tools" / "answer-overrides.json"
@@ -164,12 +165,14 @@ def main():
         kept = build_subject(subject, [q for q in raw_all if q["subject"] == subject], overrides, rep)
         for i, q in enumerate(kept, 1):
             q["id"] = i
+        warned = apply_docx_warnings(subject, kept)
         out = dict(subject=subject, title=title, questions=[
-            {k: q[k] for k in ("id", "chapter", "text", "options", "answers", "note")} for q in kept])
+            {k: q[k] for k in ("id", "chapter", "text", "options", "answers", "note", "warning") if k in q}
+            for q in kept])
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         print("== %s -> %s" % (subject, path.relative_to(ROOT)))
-        print("raw Question lines: %d | unique kept: %d" % (rep["raw"], len(kept)))
+        print("raw Question lines: %d | unique kept: %d | warnings: %d" % (rep["raw"], len(kept), warned))
         print("excluded (no valid copy): %d" % len(rep["excluded"]))
         for e in rep["excluded"]:
             print("   Q%d %r -> %s" % e)

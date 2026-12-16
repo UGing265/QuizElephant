@@ -59,7 +59,7 @@ Mỗi môn 1 file, cùng schema. Web chỉ tải file của môn đang chọn.
 - `chapter`: `1 | 2 | 3 | null` (HCM luôn `null`).
 - `answers`: mảng index phương án đúng; >1 phần tử = câu nhiều đáp án.
 - `note`: ghi chú sau đáp án (vd "cả A và B đều đúng").
-- `warning` (tùy chọn): câu nguồn có vấn đề, giữ nguyên chữ; web hiện dấu `*` đỏ + dòng "Lưu ý" ngay từ đầu. Hiện chỉ nguồn Quizlet dùng (`tools/quizlet-question-warnings.json`, danh sách: `docs/plan/hcm202-quizlet-flagged-questions.txt`).
+- `warning` (tùy chọn): câu nguồn có vấn đề, giữ nguyên chữ; web hiện nút `!` đỏ, rê chuột/chạm để xem ghi chú. Quizlet: `tools/quizlet-question-warnings.json` (danh sách: `docs/plan/hcm202-quizlet-flagged-questions.txt`). Tổng hợp kì 9: `tools/docx-question-warnings.json` (10 câu HCM lệch đáp án với Quizlet).
 
 ## Script chuyển đổi docx → JSON
 
