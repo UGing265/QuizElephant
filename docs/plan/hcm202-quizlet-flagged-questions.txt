@@ -1,0 +1,145 @@
+CÂU CÓ VẤN ĐỀ - HCM202 nguồn Quizlet 675 câu (Nhung Hoàng)
+Câu vẫn giữ nguyên chữ, web hiện dấu * + ghi chú để người làm cảnh giác.
+Sửa danh sách: tools/quizlet-question-warnings.json rồi chạy lại script.
+
+======================================================================
+Câu 20 *: Luận điểm: "Cách mệnh trước hết phải có cái gì? Trước hết phải có đảng cách mệnh, để trong thì vận động và tổ chức dân chúng, ngoài thì liên lạc với dân tộc bị áp bức và vô sản giai cấp ở mọi nơi. Đảng có vững thì cách mạng mới thành công, cũng như người cầm lái có vững thuyền mới chạy" được trích từ tác phẩm nào của Hồ Chí Minh?
+   A. Bản án chế độ thực dân Pháp
+   B. Đường kách mệnh
+   C. Bản án chế độ thực dân Pháp
+   D. Thường thức chính trị
+   Đáp án nguồn: B
+   * Nguồn lỗi: phương án A và C trùng nhau.
+======================================================================
+Câu 50 *: Quy luật ra đời của Đảng được Hồ Chí Minh vạch ra
+   A. Không phù hợp với tinh thần của chủ nghĩa Mác- Lênin
+   B. Trái với tinh thần của chủ nghĩa Mác- Lênin
+   C. Không trái với tinh thần của chủ nghĩa Mác- Lênin
+   Đáp án nguồn: C
+   * Có thể thiếu phương án: thẻ nằm cuối trang PDF.
+======================================================================
+Câu 84 *: Hồ Chí Minh viết
+   A. Một Đảng mà giấu giếm khuyết điểm của mình là một đảng hỏng
+   B. Một Đảng mà giấu giếm khuyết điểm của mình là một đảng cần phải xóa bỏ
+   C. Một Đảng mà giấu giếm khuyết điểm của mình là một đảng cần phải thay thế
+   Đáp án nguồn: A
+   * Có thể thiếu phương án D (thẻ nằm cuối trang PDF; bộ docx có thêm "…là một đảng cần phải thay đổi").
+======================================================================
+Câu 95 *: Theo Hồ Chí Minh, chế độ xã hội chủ nghĩa là chế độ do dân làm chủ, thì mỗi con người được coi là
+   A. Bộ phận của tập thể
+   B. Một tế bào của xã hội
+   C. Đều là một cá thể trong xã hội
+   D. Một phần của tập thể
+   Đáp án nguồn: B
+   * Đáp án lệch với bộ docx (docx chọn "Bộ phận của tập thể").
+======================================================================
+Câu 145 *: Theo Hồ Chí Minh, nhà nước do dân thể hiện ở chỗ:
+   A. Do nhân dân quyết định
+   B. Do nhân dân chi phối
+   C. Do nhân dân áp đặt
+   D. Do nhân dân kiểm soát
+   Đáp án nguồn: D
+   * Đáp án lệch với bộ docx (docx chọn "Do nhân dân quyết định").
+======================================================================
+Câu 157 *: Đâu là chức năng của văn hóa theo tư tưởng Hồ Chí Minh?
+   A. mở rộng hiểu biết, nâng cao dân trí.
+   B. mở rộng hiểu biết, nâng cao quan trí.
+   C. mở rộng hiểu biết, nâng cao trình độ.
+   Đáp án nguồn: A
+   * Có thể thiếu phương án: thẻ nằm cuối trang PDF.
+======================================================================
+Câu 165 *: Theo tư tưởng Hồ Chí Minh, Đảng Cộng sản Việt Nam vừa là người lãnh đạo, vừa là người đầy tớ trung thành của nhân dân, Đảng phải chăm lo mối quan hệ giữa Đảng với dân là nhằm:
+   A. Xác định vị thế cầm quyền của Đảng.
+   B. Xác định phương thức cầm quyền của Đảng.
+   C. Xác định năng lực cầm quyền của Đảng.
+   D. Xác định tính chất cầm quyền của Đảng.
+   Đáp án nguồn: A
+   * Đáp án lệch với bộ docx (docx chọn "Xác định năng lực cầm quyền của Đảng").
+======================================================================
+Câu 191 *: Hồ Chí Minh cho rằng xây dựng văn hóa mới trước hết cần phải làm gì?
+   A. Tư tưởng phải được tự do
+   B. Tư tưởng phải được nuôi dưỡng
+   C. Phải xây dựng xã hội dân chủ
+   Đáp án nguồn: C
+   * Đáp án lệch với bộ docx (docx chọn "Tư tưởng phải được nuôi dưỡng").
+======================================================================
+Câu 221 *: Hồ Chí Minh cho rằng đoàn kết toàn dân để:
+   A. Phụng sự nhân dân
+   B. Phụng sự cách mạng
+   C. Phụng sự tổ quốc
+   Đáp án nguồn: C
+   * Có thể thiếu phương án D (thẻ nằm cuối trang PDF; bộ docx có thêm "Phụng sự xã hội").
+======================================================================
+Câu 230 *: Nguyễn Ái Quốc vào Đảng Xã hội Pháp năm nào?
+   A. 1917
+   B. 1918
+   C. 1919
+   D. 1920
+   Đáp án nguồn: C
+   * Đáp án lệch với bộ docx (docx chọn 1918; giáo trình ghi 1919).
+======================================================================
+Câu 301 *: Hồ Chí Minh vạch ra mâu thuẫn cơ bản của cách mạng dân tộc thuộc địa là
+   A. Nhân dân với thực dân, phong kiến
+   B. Nhân dân với thực dân, địa chủ
+   C. Nhân dân với thực dân, đế quốc
+   Đáp án nguồn: C
+   * Đáp án lệch với bộ docx (docx chọn "Nhân dân với thực dân phong kiến").
+======================================================================
+Câu 357 *: Nội dung nào không đúng với tư tưởng Hồ Chí Minh, để xác định bước đi và tìm cách làm của chủ nghĩa xã hội phù hợp với Việt Nam cần phải:
+   A. Theo bước đi của các nước xã hội chủ nghĩa, vừa làm vừa tìm kiếm mô hình phù hợp.
+   B. Quán triệt các nguyên lý cơ bản của chủ nghĩa Mác-Lênin về xây dựng chế độ mới, có thể tham khảo, học tập kinh nghiệm của các nước anh em.
+   Đáp án nguồn: A
+   * Có thể thiếu phương án: thẻ bị cắt ở cuối trang PDF, chỉ còn 2 phương án.
+======================================================================
+Câu 372 *: Theo Hồ Chí Minh, trong quá trình hoạt động, Đảng ta phải chủ ý học tập, kế thừa những kinh nghiệm tốt của các đảng cộng sản khác, đồng thời Đảng ta phải tổng kết kinh nghiệm của mình để:
+   A. Bổ sung lý luận về Đảng Cộng sản cầm quyền
+   B. Bổ sung tư duy của Đảng Cộng sản
+   C. Bổ sung đường lối của Đảng Cộng sản
+   D. Bổ sung chủ nghĩa Mác - Lênin.
+   Đáp án nguồn: A
+   * Đáp án lệch với bộ docx (docx chọn "Bổ sung chủ nghĩa Mác-Lênin").
+======================================================================
+Câu 473 *: Trong luận điểm về cách mạng giải phóng dân tộc, chỉ ra luận điểm sai về con đường, biện pháp , lực lượng và phương pháp cách mạng của Hồ Chí Minh ?
+   A. Cách mạng giải phóng dân tộc muốn thắng lợi phải đi theo con đường cách mạng vô sản
+   B. Cách mạng giải phóng dân tộc, trong điều kiện của Việt Nam, muốn thắng lợi phải do Đảng Cộng sản lãnh đạo
+   C. Cách mạng giải phóng dân tộc phải dựa trên lực lượng đại đoàn kết dân tộc, lấy liên minh công - nông- trí làm nền tảng
+   D. Cách mạng giải phóng dân tộc cần chủ động, sáng tạo, có khả năng giành thắng lợi trước cách mạng vô sản ở chính quốc
+   Đáp án nguồn: B
+   * Đáp án lệch với bộ docx (docx chọn phương án "…dựa trên lực lượng đại đoàn kết dân tộc…").
+======================================================================
+Câu 559 *: Hồ Chí Minh cho rằng
+   A. Đại đoàn kết là vấn đề chiến lược
+   B. Đại đoàn kết là vấn đề sách lược
+   C. Đại đoàn kết là vấn đề thời đại
+   Đáp án nguồn: A
+   * Có thể thiếu phương án: thẻ nằm cuối trang PDF.
+======================================================================
+Câu 607 *: Bảo đảm dân chủ trong việc xác lập quyền lực của nhân dân.
+   A. Phải làm cho dân có ăn
+   B. Phải làm cho dân có mặc
+   C. Phải làm cho dân có chỗ ở
+   D. Phải làm cho dân được học hành
+   E. Tất cả các phương án
+   Đáp án nguồn: E
+   * Nguồn lỗi: câu hỏi có vẻ bị dán nhầm, không khớp với các phương án.
+======================================================================
+Câu 625 *: Hồ Chí Minh vạch ra lực lượng cách mạng giải phóng dân tộc:
+   A. Cách mạng là sự nghiệp của quần chúng bị áp bức
+   B. Cách mạng là sự nghiệp của công nông
+   C. Cách mạng là sự nghiệp của mọi người dân
+   Đáp án nguồn: A
+   * Đáp án lệch với bộ docx (docx chọn "Cách mạng là sự nghiệp của mọi người dân").
+======================================================================
+Câu 628 *: Nội dung nào sau đây thuộc luận điểm sáng tạo của Hồ Chí Minh về vấn đề Đảng cộng sản?
+   A. Về quy luật ra đời của Đảng Cộng sản Việt Nam
+   B. Về vấn đề tổ chức của Đảng Cộng sản Việt Nam
+   C. Về nguyên tắc xây dựng Đảng Cộng sản Việt Nam
+   Đáp án nguồn: C
+   * Đáp án lệch với bộ docx (docx chọn "Về quy luật ra đời của Đảng Cộng sản Việt Nam").
+======================================================================
+Câu 637 *: Hồ Chí Minh cho rằng thầy giáo, cô giáo trong chế độ ta cần phải góp phần vào:
+   A. Công cuộc xây dựng CNXH
+   B. Công cuộc kháng chiến chống Mỹ cứu nước
+   C. Công cuộc xây dựng xã hội mới
+   Đáp án nguồn: A
+   * Có thể thiếu phương án D (thẻ nằm cuối trang PDF; bộ docx có thêm "Kháng chiến chống Pháp").
