@@ -15,6 +15,7 @@ export function renderHomeView(root, vm, a) {
 /** Level 1: one big card per subject. */
 function subjectList(vm, a) {
   return h('div', { class: 'stack' },
+    h('div', { id: 'mascot-hero' }),
     h('h1', { class: 'headline' }, 'QuizElephant'),
     h('p', { class: 'subtitle' }, 'Chọn môn để ôn.'),
     vm.error ? h('div', { class: 'banner', role: 'alert' }, vm.error) : null,

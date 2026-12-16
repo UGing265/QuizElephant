@@ -4,7 +4,7 @@ import {
   visibleIds, setChapterFilter, goTo, isRevealed, questionStatus, commitAnswer, toggleExamOption,
   submitExam, gradeSession, createPracticeSession,
 } from './quiz-session-state.js';
-import { isMultiAnswer } from './answer-checker.js';
+import { isMultiAnswer, isCorrect } from './answer-checker.js';
 import { formatElapsed, startElapsedTimer } from './exam-elapsed-timer.js';
 import { clearSession } from './session-storage-persistence.js';
 import { renderQuestionView } from './views/question-view.js';
@@ -12,6 +12,7 @@ import { renderGridView } from './views/overview-grid-view.js';
 import { renderResultView } from './views/result-view.js';
 import { confirmDialog } from './views/dialog-view.js';
 import { bindShortcuts } from './keyboard-shortcuts.js';
+import { mascotEvent } from './mascot/elephant-mascot-dock.js';
 
 let hooks = { goHome() {}, startExam() {} };
 let screen = 'home';
@@ -49,10 +50,13 @@ function pick(orig) {
   const { question } = current();
   const s = app.session;
   if (isRevealed(s, question.id)) return;
-  if (isExam()) toggleExamOption(s, question, orig);
-  else if (isMultiAnswer(question)) {
+  if (isExam()) {
+    if (toggleExamOption(s, question, orig)) mascotEvent({ type: 'examAnswered' });
+  } else if (isMultiAnswer(question)) {
     app.pending = app.pending.includes(orig) ? app.pending.filter((i) => i !== orig) : [...app.pending, orig];
-  } else commitAnswer(s, question, [orig]);
+  } else if (commitAnswer(s, question, [orig])) {
+    mascotEvent({ type: 'answered', correct: isCorrect(question, [orig]) });
+  }
   persist();
   renderQuiz();
 }
@@ -61,6 +65,7 @@ function check() {
   const { question } = current();
   if (isExam() || !app.pending.length) return;
   if (commitAnswer(app.session, question, app.pending)) {
+    mascotEvent({ type: 'answered', correct: isCorrect(question, app.pending) });
     app.pending = [];
     persist();
     renderQuiz();
@@ -147,6 +152,8 @@ async function submit() {
   if (!ok) return;
   submitExam(s);
   persist();
+  const g = gradeSession(s, app.byId);
+  mascotEvent({ type: 'submitted', ratio: g.total ? g.correct / g.total : 0 });
   renderResult();
 }
 
