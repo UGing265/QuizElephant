@@ -25,6 +25,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from docx_question_parser import normalize, parse_docx  # noqa: E402
 from docx_question_warnings import apply_docx_warnings  # noqa: E402
+from docx_conflict_questions import build_conflict_question, write_conflict_bank  # noqa: E402
 
 DOCX = ROOT / "docs" / "Bản sao của TỔNG HỢP KÌ 9 (1).docx"
 OVERRIDES = ROOT / "tools" / "answer-overrides.json"
@@ -93,6 +94,8 @@ def build_subject(subject, raw, overrides, rep):
         base = valid[0]
         if len({answer_texts(c) for c in valid}) > 1 and key not in forced:
             rep["conflicts_excluded"].append((base["num"], base["text"][:70], [c["answer_raw"] for c in valid]))
+            rep.setdefault("conflict_questions", []).append(build_conflict_question(
+                valid, next((c["chapter"] for c in copies if c["chapter"]), None), normalize))
             continue
         if key in forced:
             letters = sorted(set(forced[key].replace("/", "").replace(",", "").upper()))
@@ -166,6 +169,8 @@ def main():
         for i, q in enumerate(kept, 1):
             q["id"] = i
         warned = apply_docx_warnings(subject, kept)
+        write_conflict_bank(subject, title, path.with_name(path.name.replace("-questions", "-conflict-questions")),
+                            rep.get("conflict_questions", []))
         out = dict(subject=subject, title=title, questions=[
             {k: q[k] for k in ("id", "chapter", "text", "options", "answers", "note", "warning") if k in q}
             for q in kept])

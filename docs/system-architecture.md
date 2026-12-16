@@ -93,6 +93,9 @@ Một môn có thể có nhiều nguồn, **không gộp, không bỏ trùng ch�
 | VNR202 | Tổng hợp kì 9 (docx) | `vnr202-questions.json` | 478 |
 | HCM202 | Tổng hợp kì 9 (docx) | `hcm202-questions.json` | 419 |
 | HCM202 | Quizlet 675 câu (PDF) | `hcm202-quizlet-questions.json` | 675 |
+| VNR202, HCM202 | Xung đột (cần tra) | `<môn>-conflict-questions.json` | 4 + 4 |
+
+Nguồn "Xung đột": câu mà các bản trong docx ghi đáp án khác nhau (bị loại khỏi bộ chính, không có override trong `tools/answer-overrides.json`). Sinh bởi `tools/docx_conflict_questions.py`: `answers` = mọi đáp án các bản đã chọn, `acceptAny: true` = chọn 1 trong số đó là tính đúng (xem `js/answer-checker.js`), `warning` ghi bao nhiêu bản chọn phương án nào. Khi điền override, câu tự chuyển về bộ chính.
 
 `tools/convert-quizlet-pdf-to-questions-json.py` (Python + `pymupdf`), cho PDF in từ Quizlet (2 cột):
 - Cột phải dòng chỉ có chữ cái (`A`, `c`, `AB`…) = đáp án, đánh dấu đầu thẻ. Cột trái từ đó tới thẻ sau = câu hỏi + phương án.

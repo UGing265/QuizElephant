@@ -1,0 +1,78 @@
+{
+  "subject": "HCM202",
+  "title": "Tư tưởng Hồ Chí Minh",
+  "questions": [
+    {
+      "id": 1,
+      "chapter": null,
+      "text": "Theo Hồ Chí Minh, để kiểm soát quyền lực nhà nước trước tiên cần phải làm gì?",
+      "options": [
+        "Phát huy vai trò giám sát của dân chúng",
+        "Phát huy vai trò, trách nhiệm của Đảng Cộng sản",
+        "Tăng cường vai trò giám sát của hội đồng nhân dân",
+        "Tăng cường trách nhiệm của mặt trận tổ quốc"
+      ],
+      "answers": [
+        0,
+        1
+      ],
+      "note": null,
+      "acceptAny": true,
+      "warning": "Đáp án chưa thống nhất: 1 bản chọn \"Phát huy vai trò giám sát của dân chúng\"; 1 bản chọn \"Phát huy vai trò, trách nhiệm của Đảng Cộng sản\". Chọn một trong các đáp án đó đều tính đúng, nên tra lại."
+    },
+    {
+      "id": 2,
+      "chapter": null,
+      "text": "Chế độ xã hội dưới sự lãnh đạo của Đảng Cộng sản và giai cấp công nhân, đánh đổ đế quốc và phong kiến; trên nền tảng công nông liên minh, nhân dân lao động làm chủ, nhân dân dân chủ chuyên chính theo tư tưởng Mác - Lênin, theo Hồ Chí Minh đó là:",
+      "options": [
+        "Chế độ dân chủ mới",
+        "Chế độ dân chủ nhân dân",
+        "Chế độ dân chủ xã hội chủ nghĩa",
+        "Chế độ chuyên chính vô sản"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "note": null,
+      "acceptAny": true,
+      "warning": "Đáp án chưa thống nhất: 1 bản chọn \"Chế độ dân chủ xã hội chủ nghĩa\"; 1 bản chọn \"Chế độ dân chủ mới\". Chọn một trong các đáp án đó đều tính đúng, nên tra lại."
+    },
+    {
+      "id": 3,
+      "chapter": null,
+      "text": "Sức mạnh dân tộc trong tư tưởng Hồ Chí Minh bao gồm những thành tố nào?",
+      "options": [
+        "Chủ nghĩa yêu nước và văn hóa truyền thống Việt Nam Chủ nghĩa yêu nước và truyền thống văn hóa Việt Nam; tinh thần đoàn kết, ý thức đấu tranh cho độc lập, tự do; và tinh thần quốc tế vô sản",
+        "Tinh thần đoàn kết, ý thức đấu tranh cho độc lập, tự do",
+        "Ý chí tự lực, tự cường và tinh thần quốc tế vô sản",
+        "Chủ nghĩa yêu nước và truyền thống văn hóa Việt Nam; tinh thần đoàn kết, ý thức đấu tranh cho độc lập, tự do; và ý chí tự lực, tự cường"
+      ],
+      "answers": [
+        0,
+        3
+      ],
+      "note": null,
+      "acceptAny": true,
+      "warning": "Đáp án chưa thống nhất: 1 bản chọn \"Chủ nghĩa yêu nước và văn hóa truyền thống Việt…\"; 1 bản chọn \"Chủ nghĩa yêu nước và truyền thống văn hóa Việt…\". Chọn một trong các đáp án đó đều tính đúng, nên tra lại."
+    },
+    {
+      "id": 4,
+      "chapter": null,
+      "text": "Theo Hồ Chí Minh, ưu điểm lớn nhất của chủ nghĩa Mác là gì?",
+      "options": [
+        "Bản chất cách mạng",
+        "Chủ nghĩa nhân đạo triệt để",
+        "Phương pháp làm việc biện chứng",
+        "Bản chất khoa học"
+      ],
+      "answers": [
+        1,
+        2
+      ],
+      "note": null,
+      "acceptAny": true,
+      "warning": "Đáp án chưa thống nhất: 1 bản chọn \"Chủ nghĩa nhân đạo triệt để\"; 1 bản chọn \"Phương pháp làm việc biện chứng\". Chọn một trong các đáp án đó đều tính đúng, nên tra lại."
+    }
+  ]
+}
