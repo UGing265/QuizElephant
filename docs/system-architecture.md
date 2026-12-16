@@ -155,6 +155,25 @@ Random dùng `crypto.getRandomValues` (đều hơn `Math.random`).
 - Câu nhiều đáp án: đúng khi **tập** chọn = **tập** `answers` (không chấm điểm từng phần).
 - Kết quả exam: `đúng / tổng`, %, danh sách id câu sai.
 
+## Mascot voi 3D
+
+Con voi 3D ("An elephant never forgets") là bạn đồng hành, không ảnh hưởng logic làm bài.
+
+| File | Vai trò |
+|---|---|
+| `assets/quiz-elephant-mascot.glb` | Model đã nén (meshopt + webp), 1.31MB |
+| `js/mascot/elephant-mascot-renderer.js` | three.js: scene, camera, ánh sáng, tải GLB, AnimationMixer |
+| `js/mascot/elephant-mascot-dock.js` | Khung voi hero/góc dưới phải, nút ẩn/hiện, lazy load, reduced-motion |
+| `js/mascot/elephant-mascot-reactions.js` | Logic thuần: sự kiện app → động tác (test: `tests/elephant-mascot-reactions.test.mjs`) |
+| `css/elephant-mascot.css` | Style khung voi |
+
+Sự kiện → động tác (`home`, `poke`, `start`, `answered{correct}`, `examAnswered`, `submitted{ratio}`): bảng đầy đủ ở [docs/plans/261216-1730-elephant-mascot/story-and-design.md](plans/261216-1730-elephant-mascot/story-and-design.md).
+
+- Tải trễ: trang hiện xong mới `import()` three.js + model; lỗi tải hoặc không có WebGL → ẩn voi im lặng, app vẫn chạy bình thường.
+- `prefers-reduced-motion: reduce`: voi đứng yên 1 khung Idle, bỏ qua sự kiện.
+- Nút ẩn/hiện lưu ở localStorage key `quizElephant.mascot.hidden`.
+- Ghi công model (bắt buộc theo CC BY-NC 4.0, chỉ dùng phi thương mại): tooltip khi rê chuột vào voi + comment đầy đủ link trong `index.html`. "Elephant - Stylized 3D Model" của AnimalMesh 3D (Sketchfab).
+
 ## Deploy
 
 GitHub Pages từ nhánh `main`, thư mục gốc. Không build. Mở local cần server tĩnh (vì `fetch` JSON không chạy với `file://`): `npx serve .` hoặc VS Code Live Server.

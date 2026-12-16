@@ -1,0 +1,28 @@
+/* Elephant mascot: hero on home, fixed corner box during quizzes. */
+.mascot { position: relative; }
+.mascot[hidden], .mascot-stage[hidden] { display: none; }
+.mascot-canvas { display: block; width: 100%; height: 100%; }
+.mascot-stage { width: 100%; height: 100%; cursor: pointer; touch-action: manipulation; }
+
+.mascot-toggle {
+  position: absolute; top: 0; right: 0; z-index: 1;
+  padding: 4px 10px; border: 1px solid var(--md-sys-color-outline-variant); border-radius: var(--md-sys-shape-corner-full);
+  background: var(--md-sys-color-surface-container); color: var(--md-sys-color-on-surface-variant);
+  font: inherit; font-size: 12px; cursor: pointer; opacity: .85;
+}
+.mascot-toggle:hover, .mascot-toggle:focus-visible { opacity: 1; background: var(--md-state-hover); }
+
+.mascot--hero { height: 220px; margin: 0 auto 8px; max-width: 420px; }
+.mascot--hero.is-off { height: auto; display: flex; justify-content: center; }
+.mascot--hero.is-off .mascot-toggle { position: static; }
+
+.mascot--corner { position: fixed; right: 8px; bottom: 8px; z-index: 5; width: 140px; height: 140px; pointer-events: none; }
+.mascot--corner .mascot-stage, .mascot--corner .mascot-toggle { pointer-events: auto; }
+.mascot--corner .mascot-toggle { top: -30px; } /* above the box, never over the elephant */
+.mascot--corner.is-off { width: auto; height: auto; }
+.mascot--corner.is-off .mascot-toggle { position: static; }
+
+/* keep answer options reachable above the corner box on small screens */
+body[data-mascot="corner"] .screen { padding-bottom: 190px; }
+body[data-mascot="corner-off"] .screen { padding-bottom: 64px; }
+

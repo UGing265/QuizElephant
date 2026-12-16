@@ -10,6 +10,7 @@ import {
 import { renderHomeView } from './views/home-view.js';
 import { confirmDialog } from './views/dialog-view.js';
 import { initController, enterSession } from './quiz-controller.js';
+import { showMascot, mascotEvent } from './mascot/elephant-mascot-dock.js';
 
 // `subject` holds the selected SOURCE key (bank + storage namespace), e.g. 'HCM202-quizlet'.
 let subject = loadLastSubject(SOURCES.map((s) => s.key));
@@ -42,6 +43,8 @@ function renderHome() {
     onNewExam: () => start('exam', true),
   });
   show('home');
+  showMascot('hero');
+  mascotEvent({ type: 'home' });
 }
 
 /** Load the bank, then restore the saved session or create a new one, then open it. */
@@ -62,6 +65,8 @@ async function start(mode, fresh) {
     if (!session) session = mode === 'exam' ? createExamSession(bank) : createPracticeSession(bank);
     Object.assign(app, { subject, bank, byId, session, pending: [] });
     persist();
+    showMascot('corner');
+    mascotEvent({ type: 'start' });
     enterSession();
   } catch (e) {
     console.error(e);
