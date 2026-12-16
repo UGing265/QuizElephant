@@ -16,19 +16,26 @@ let subject = loadLastSubject(SOURCES.map((s) => s.key));
 let error = null;
 const subjectOf = (key) => SOURCES.find((s) => s.key === key).subject;
 const pick = (key) => { subject = key; error = null; saveLastSubject(key); renderHome(); };
+// Home level: null = subject cards; a subject code = that subject's source cards.
+// Coming back from a quiz keeps the subject open (renderHome does not reset it).
+let openSubject = null;
 
 // Practice with no answers yet is not worth a "continue" state.
 const nonEmpty = (sum) => (sum && sum.answered > 0 ? sum : null);
 
 function renderHome() {
   stopTimer();
-  const current = SUBJECTS.find((s) => s.code === subjectOf(subject));
   renderHomeView(screenEl('home'), {
-    subjects: SUBJECTS, subjectCode: current.code, sources: current.sources, source: subject, error,
+    subjects: SUBJECTS, openSubject, source: subject, error,
     practice: nonEmpty(summarizeSaved(subject, 'practice')),
     exam: summarizeSaved(subject, 'exam'),
   }, {
-    onSubject: (code) => pick(SUBJECTS.find((s) => s.code === code).sources[0].key),
+    onOpenSubject: (code) => {
+      openSubject = code;
+      // keep the last-used source if it belongs to this subject, else its first source
+      pick(subjectOf(subject) === code ? subject : SUBJECTS.find((s) => s.code === code).sources[0].key);
+    },
+    onBack: () => { openSubject = null; error = null; renderHome(); },
     onSource: pick,
     onPractice: () => start('practice', false),
     onExam: () => start('exam', false),

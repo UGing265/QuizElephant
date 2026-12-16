@@ -4,12 +4,12 @@
 // one bank and is also the localStorage namespace; the first source keeps key = subject code
 // so progress saved before multi-source support still loads.
 export const SUBJECTS = [
-  { code: 'VNR202', sources: [
-    { key: 'VNR202', label: 'Tổng hợp kì 9', file: 'data/vnr202-questions.json' },
+  { code: 'VNR202', title: 'Lịch sử Đảng Cộng sản Việt Nam', sources: [
+    { key: 'VNR202', label: 'Tổng hợp kì 9', desc: '478 câu · lọc theo chương', file: 'data/vnr202-questions.json' },
   ] },
-  { code: 'HCM202', sources: [
-    { key: 'HCM202', label: 'Tổng hợp kì 9', file: 'data/hcm202-questions.json' },
-    { key: 'HCM202-quizlet', label: 'Quizlet 675 câu', file: 'data/hcm202-quizlet-questions.json' },
+  { code: 'HCM202', title: 'Tư tưởng Hồ Chí Minh', sources: [
+    { key: 'HCM202', label: 'Tổng hợp kì 9', desc: '419 câu', file: 'data/hcm202-questions.json' },
+    { key: 'HCM202-quizlet', label: 'Quizlet Nhung Hoàng', desc: '675 câu · 19 câu đánh dấu *', file: 'data/hcm202-quizlet-questions.json' },
   ] },
 ];
 

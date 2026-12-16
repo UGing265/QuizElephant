@@ -75,3 +75,23 @@ h1, h2, p { margin: 0; }
 .md-dialog::backdrop { background: rgb(0 0 0 / .4); }
 .md-dialog h2 { font: 400 24px/32px Roboto, sans-serif; margin-bottom: 16px; }
 .dialog-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 24px; }
+
+/* Home pick cards (subject list + source list) */
+/* side by side (2 columns), wraps to 1 column only on very narrow screens */
+.pick-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+.pick-card {
+  display: flex; align-items: flex-start; gap: 8px; width: 100%; min-height: 112px; padding: 16px;
+  text-align: left; cursor: pointer; border: 1px solid var(--md-sys-color-outline-variant);
+  border-radius: var(--md-sys-shape-corner-medium); background: var(--md-sys-color-surface-container);
+  color: var(--md-sys-color-on-surface); font: inherit;
+}
+.pick-card:hover { background: var(--md-state-hover); }
+.pick-card[aria-checked="true"] {
+  border-color: var(--md-sys-color-primary); background: var(--md-sys-color-secondary-container);
+  color: var(--md-sys-color-on-secondary-container);
+}
+.pick-card > .material-symbols-outlined { color: var(--md-sys-color-primary); }
+.pick-body { display: flex; flex-direction: column; flex: 1; min-width: 0; }
+.pick-title { font: 500 18px/24px Roboto, sans-serif; }
+.pick-sub { font-size: 14px; line-height: 20px; }
+.pick-meta { font-size: 13px; line-height: 18px; color: var(--md-sys-color-on-surface-variant); }
