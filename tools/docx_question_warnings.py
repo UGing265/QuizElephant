@@ -1,7 +1,8 @@
 """Attach hand-written `warning` texts to questions of the docx banks ("Tổng hợp kì 9").
 
 tools/docx-question-warnings.json: [{"subject": "HCM202", "question": "unique substring of the
-question text", "warning": "short plain text"}]. Each entry must match exactly 1 question of its
+question text", "warning": "short plain text, shown before answering (optional)", "note": "extra
+text appended to the note shown after answering (optional)"}]. Each entry must match exactly 1 question of its
 subject, else the converter aborts. Question text is never changed; the web shows a red "!" badge.
 """
 import json
@@ -25,6 +26,9 @@ def apply_docx_warnings(subject, questions):
         if len(hits) != 1:
             sys.exit("ERROR: warning %r matches %d questions in %s (need exactly 1)"
                      % (w["question"], len(hits), subject))
-        hits[0]["warning"] = w["warning"]
+        if w.get("warning"):
+            hits[0]["warning"] = w["warning"]
+        if w.get("note"):
+            hits[0]["note"] = "\n".join(x for x in (hits[0].get("note"), w["note"]) if x)
         count += 1
     return count

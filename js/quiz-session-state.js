@@ -2,20 +2,23 @@
 import { generateExam, EXAM_SIZE } from './exam-generator.js';
 import { isCorrect, isMultiAnswer } from './answer-checker.js';
 
-const base = (mode, questionIds) => ({
-  mode, questionIds, optionOrder: {}, responses: {}, currentIndex: 0,
+// bankSize: question count of the bank the session was made from. Ids are positions in the bank,
+// so when the bank changes (questions added/inserted) old ids may point at other questions:
+// restoreSession then drops the saved session.
+const base = (mode, questionIds, bankSize) => ({
+  mode, questionIds, bankSize, optionOrder: {}, responses: {}, currentIndex: 0,
   chapterFilter: 'all', startedAt: null, submittedAt: null,
 });
 
 export const indexQuestions = (bank) => new Map(bank.questions.map((q) => [q.id, q]));
 
 export function createPracticeSession(bank) {
-  return base('practice', bank.questions.map((q) => q.id));
+  return base('practice', bank.questions.map((q) => q.id), bank.questions.length);
 }
 
 export function createExamSession(bank, now = Date.now(), rand) {
   const { questionIds, optionOrder } = generateExam(bank.questions, EXAM_SIZE, rand);
-  return { ...base('exam', questionIds), optionOrder, startedAt: now };
+  return { ...base('exam', questionIds, bank.questions.length), optionOrder, startedAt: now };
 }
 
 /** Ids shown on screen (practice honours the chapter filter; responses are untouched). */
@@ -97,7 +100,7 @@ const isPermutation = (order, n) =>
 /** Validate a saved session against the bank. Returns a clean session or null (=> start fresh). */
 export function restoreSession(raw, mode, byId) {
   try {
-    if (!raw || typeof raw !== 'object' || raw.mode !== mode) return null;
+    if (!raw || typeof raw !== 'object' || raw.mode !== mode || raw.bankSize !== byId.size) return null;
     if (!Array.isArray(raw.questionIds) || raw.questionIds.length === 0) return null;
     if (!raw.questionIds.every((id) => byId.has(id))) return null;
     if (!raw.responses || typeof raw.responses !== 'object') return null;
@@ -105,7 +108,7 @@ export function restoreSession(raw, mode, byId) {
       const q = byId.get(Number(id));
       if (!q || !Array.isArray(sel) || !sel.every((i) => Number.isInteger(i) && i >= 0 && i < q.options.length)) return null;
     }
-    const s = { ...base(mode, raw.questionIds), responses: raw.responses };
+    const s = { ...base(mode, raw.questionIds, raw.bankSize), responses: raw.responses };
     if (Number.isInteger(raw.currentIndex) && raw.currentIndex >= 0) s.currentIndex = raw.currentIndex;
     if (mode === 'exam') {
       if (!Number.isFinite(raw.startedAt)) return null;

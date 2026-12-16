@@ -5,12 +5,10 @@
 // so progress saved before multi-source support still loads.
 export const SUBJECTS = [
   { code: 'VNR202', title: 'Lịch sử Đảng Cộng sản Việt Nam', sources: [
-    { key: 'VNR202', label: 'Tổng hợp kì 9', desc: '478 câu · lọc theo chương', file: 'data/vnr202-questions.json' },
-    { key: 'VNR202-conflict', label: 'Xung đột (cần tra)', desc: '4 câu nguồn ghi 2 đáp án khác nhau', file: 'data/vnr202-conflict-questions.json' },
+    { key: 'VNR202', label: 'Tổng hợp kì 9', desc: '482 câu · lọc theo chương', file: 'data/vnr202-questions.json' },
   ] },
   { code: 'HCM202', title: 'Tư tưởng Hồ Chí Minh', sources: [
-    { key: 'HCM202', label: 'Tổng hợp kì 9', desc: '419 câu', file: 'data/hcm202-questions.json' },
-    { key: 'HCM202-conflict', label: 'Xung đột (cần tra)', desc: '4 câu nguồn ghi 2 đáp án khác nhau', file: 'data/hcm202-conflict-questions.json' },
+    { key: 'HCM202', label: 'Tổng hợp kì 9', desc: '423 câu', file: 'data/hcm202-questions.json' },
     { key: 'HCM202-quizlet', label: 'Quizlet Nhung Hoàng', desc: '675 câu · 19 câu đánh dấu *', file: 'data/hcm202-quizlet-questions.json' },
   ] },
 ];
@@ -44,7 +42,7 @@ export async function loadBank(key) {
   if (cache.has(key)) return cache.get(key);
   const source = SOURCES.find((s) => s.key === key);
   if (!source) throw new Error(`Nguồn câu hỏi không tồn tại: ${key}`);
-  const res = await fetch(source.file);
+  const res = await fetch(source.file, { cache: 'no-cache' }); // always revalidate: banks get updated
   if (!res.ok) throw new Error(`Không tải được ${source.file} (HTTP ${res.status}).`);
   const bank = validateBank(await res.json());
   cache.set(key, bank);

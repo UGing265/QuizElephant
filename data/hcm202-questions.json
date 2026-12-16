@@ -3469,6 +3469,21 @@
     {
       "id": 233,
       "chapter": null,
+      "text": "Theo Hồ Chí Minh, để kiểm soát quyền lực nhà nước trước tiên cần phải làm gì?",
+      "options": [
+        "Phát huy vai trò giám sát của dân chúng",
+        "Phát huy vai trò, trách nhiệm của Đảng Cộng sản",
+        "Tăng cường vai trò giám sát của hội đồng nhân dân",
+        "Tăng cường trách nhiệm của mặt trận tổ quốc"
+      ],
+      "answers": [
+        1
+      ],
+      "note": "Giáo trình Tư tưởng Hồ Chí Minh tr.91: \"Về hình thức kiểm soát quyền lực nhà nước, Hồ Chí Minh, trước hết, cần phát huy vai trò, trách nhiệm của Đảng Cộng sản Việt Nam\". (Nguồn có bản chọn \"giám sát của dân chúng\".)"
+    },
+    {
+      "id": 234,
+      "chapter": null,
       "text": "Trong những câu nói sau đây, câu nào không phải là của Hồ Chí Minh?",
       "options": [
         "“Chúng ta đã xây dựng nên nước Việt Nam Dân chủ Cộng hòa. Nhưng nếu nước độc lập mà dân không được hưởng hạnh phúc tự do, thì độc lập cũng chẳng có nghĩa lý gì”.",
@@ -3482,7 +3497,7 @@
       "note": null
     },
     {
-      "id": 234,
+      "id": 235,
       "chapter": null,
       "text": "Vận dụng tư tưởng Hồ Chí Minh cần phải nắm vững quan điểm nào?",
       "options": [
@@ -3497,7 +3512,7 @@
       "note": null
     },
     {
-      "id": 235,
+      "id": 236,
       "chapter": null,
       "text": "Luật cải cách ruộng đất quy định nội dung nào?",
       "options": [
@@ -3512,7 +3527,7 @@
       "note": null
     },
     {
-      "id": 236,
+      "id": 237,
       "chapter": null,
       "text": "Theo Hồ Chí Minh, quyền lãnh đạo Mặt trận của Đảng không phải do Đảng tự phong cho mình, mà phải được thực hiện như thế nào?",
       "options": [
@@ -3527,7 +3542,7 @@
       "note": null
     },
     {
-      "id": 237,
+      "id": 238,
       "chapter": null,
       "text": "Văn kiện nào của Đảng Lao động Việt Nam đã khẳng định: “Dân tộc ta, nhân dân ta, non sông đất nước ta đã sinh ra Hồ Chủ Tịch, người anh hùng dân tộc vĩ đại, và chính Người đã làm rạng rỡ dân tộc ta, nhân dân ta và non sông đất nước ta”?",
       "options": [
@@ -3542,7 +3557,7 @@
       "note": null
     },
     {
-      "id": 238,
+      "id": 239,
       "chapter": null,
       "text": "Tư tưởng Hồ Chí Minh hình thành trên cơ sở nào?",
       "options": [
@@ -3557,7 +3572,7 @@
       "note": null
     },
     {
-      "id": 239,
+      "id": 240,
       "chapter": null,
       "text": "Để chuẩn bị thành lập Đảng Cộng sản Việt Nam, Nguyễn Ái Quốc đã từ Liên Xô về Trung Quốc năm nào?",
       "options": [
@@ -3572,7 +3587,7 @@
       "note": null
     },
     {
-      "id": 240,
+      "id": 241,
       "chapter": null,
       "text": "Trong xã hội hiện nay, vận dụng tư tưởng Hồ Chí Minh về đạo đức cán bộ có còn phù hợp không?",
       "options": [
@@ -3587,7 +3602,7 @@
       "note": null
     },
     {
-      "id": 241,
+      "id": 242,
       "chapter": null,
       "text": "Cách diễn đạt nào dưới đây là của Hồ Chí Minh?",
       "options": [
@@ -3602,7 +3617,7 @@
       "note": null
     },
     {
-      "id": 242,
+      "id": 243,
       "chapter": null,
       "text": "Trong các quan điểm dưới đây, đâu là quan điểm của Hồ Chí Minh?",
       "options": [
@@ -3617,7 +3632,7 @@
       "note": null
     },
     {
-      "id": 243,
+      "id": 244,
       "chapter": null,
       "text": "Đâu là nguyên tắc xây dựng đạo đức mới trong tư tưởng Hồ Chí Minh?",
       "options": [
@@ -3632,7 +3647,7 @@
       "note": null
     },
     {
-      "id": 244,
+      "id": 245,
       "chapter": null,
       "text": "Theo Hồ Chí Minh, đâu là lực lượng lãnh đạo Mặt trận dân tộc thống nhất?",
       "options": [
@@ -3647,7 +3662,7 @@
       "note": null
     },
     {
-      "id": 245,
+      "id": 246,
       "chapter": null,
       "text": "Theo Hồ Chí Minh, để thực hiện chiến lược “trồng người”, cần có nhiều biện pháp, nhưng biện pháp quan trọng bậc nhất là:",
       "options": [
@@ -3662,7 +3677,7 @@
       "note": null
     },
     {
-      "id": 246,
+      "id": 247,
       "chapter": null,
       "text": "Theo chủ tịch Hồ Chí Minh, đặc điểm của giai cấp địa chủ ở Việt Nam là gì?",
       "options": [
@@ -3677,7 +3692,7 @@
       "note": null
     },
     {
-      "id": 247,
+      "id": 248,
       "chapter": null,
       "text": "Theo quan điểm của Hồ Chí Minh, đặc điểm của thời kỳ quá độ ở Việt Nam là gì?",
       "options": [
@@ -3692,7 +3707,7 @@
       "note": null
     },
     {
-      "id": 248,
+      "id": 249,
       "chapter": null,
       "text": "Theo Hồ Chí Minh, một trong những đặc điểm của Nhà nước pháp quyền là gì?",
       "options": [
@@ -3707,7 +3722,7 @@
       "note": null
     },
     {
-      "id": 249,
+      "id": 250,
       "chapter": null,
       "text": "Hồ Chí Minh lần đầu tiên đưa ra định nghĩa văn hóa vào lúc nào?",
       "options": [
@@ -3722,7 +3737,7 @@
       "note": null
     },
     {
-      "id": 250,
+      "id": 251,
       "chapter": null,
       "text": "Hồ Chí Minh lần đầu tiên đã đưa ra một định nghĩa về văn hóa trong tác phẩm nào?",
       "options": [
@@ -3737,7 +3752,7 @@
       "note": null
     },
     {
-      "id": 251,
+      "id": 252,
       "chapter": null,
       "text": "Đâu là quan điểm đúng trong tư tưởng Hồ Chí Minh?",
       "options": [
@@ -3752,7 +3767,7 @@
       "note": null
     },
     {
-      "id": 252,
+      "id": 253,
       "chapter": null,
       "text": "Theo Hồ Chí Minh, “văn hóa [...] cho quốc dân đi”. Từ nào còn thiếu trong dấu [...]?",
       "options": [
@@ -3767,7 +3782,7 @@
       "note": null
     },
     {
-      "id": 253,
+      "id": 254,
       "chapter": null,
       "text": "Hồ Chí Minh khẳng định: “Văn hóa phải soi đường cho quốc dân đi” là nói đến vấn đề gì?",
       "options": [
@@ -3782,7 +3797,7 @@
       "note": null
     },
     {
-      "id": 254,
+      "id": 255,
       "chapter": null,
       "text": "Trong các mệnh đề về đạo đức của mình, theo Hồ Chí Minh, đâu là cái đức lớn nhất:",
       "options": [
@@ -3797,7 +3812,7 @@
       "note": null
     },
     {
-      "id": 255,
+      "id": 256,
       "chapter": null,
       "text": "Đâu là chuẩn mực đạo đức cách mạng trong tư tưởng Hồ Chí Minh?",
       "options": [
@@ -3811,7 +3826,7 @@
       "note": null
     },
     {
-      "id": 256,
+      "id": 257,
       "chapter": null,
       "text": "Theo tư tưởng Hồ Chí Minh, con người mới xã hội chủ nghĩa là con người như thế nào?",
       "options": [
@@ -3826,7 +3841,7 @@
       "note": null
     },
     {
-      "id": 257,
+      "id": 258,
       "chapter": null,
       "text": "Hồ Chí Minh đã đề ra những nhiệm vụ cấp bách của Nhà nước Việt Nam Dân chủ Cộng hòa vào thời điểm nào?",
       "options": [
@@ -3841,7 +3856,7 @@
       "note": null
     },
     {
-      "id": 258,
+      "id": 259,
       "chapter": null,
       "text": "Tác phẩm “Cần Kiệm Liêm Chính” của Hồ Chí Minh được xuất bản vào thời gian nào?",
       "options": [
@@ -3856,7 +3871,7 @@
       "note": null
     },
     {
-      "id": 259,
+      "id": 260,
       "chapter": null,
       "text": "Theo Hồ Chí Minh, chủ nghĩa cá nhân, lợi mình hại người, tự do vô tổ chức, vô kỷ luật và những tính xấu khác được coi là:",
       "options": [
@@ -3871,7 +3886,7 @@
       "note": null
     },
     {
-      "id": 260,
+      "id": 261,
       "chapter": null,
       "text": "Trong tác phẩm “Nâng cao đạo đức cách mạng, quét sạch chủ nghĩa cá nhân” viết trên báo Nhân dân, năm 1969, Hồ Chí Minh ví chủ nghĩa cá nhân như:",
       "options": [
@@ -3886,7 +3901,7 @@
       "note": null
     },
     {
-      "id": 261,
+      "id": 262,
       "chapter": null,
       "text": "Khái niệm con người theo quan niệm của Hồ Chí Minh là con người như thế nào?",
       "options": [
@@ -3901,7 +3916,7 @@
       "note": null
     },
     {
-      "id": 262,
+      "id": 263,
       "chapter": null,
       "text": "Nhận định nào sau đây đúng với khái niệm con người trong tư tưởng Hồ Chí Minh?",
       "options": [
@@ -3916,7 +3931,7 @@
       "note": null
     },
     {
-      "id": 263,
+      "id": 264,
       "chapter": null,
       "text": "Theo Hồ Chí Minh, ngoài lợi ích của giai cấp, của nhân dân và toàn thể dân tộc Việt Nam, Đảng cần phải có thêm điều gì?",
       "options": [
@@ -3931,7 +3946,7 @@
       "note": null
     },
     {
-      "id": 264,
+      "id": 265,
       "chapter": null,
       "text": "Trong công tác xây dựng Đảng, Hồ Chí Minh xác định: “mục đích phê bình cốt để [...] giúp nhau tiến bộ”. Câu là cụm từ còn thiếu trong dấu [...]?",
       "options": [
@@ -3946,7 +3961,7 @@
       "note": null
     },
     {
-      "id": 265,
+      "id": 266,
       "chapter": null,
       "text": "Hồ Chí Minh cho rằng, “Vì... loài người mới sáng tạo và phát minh ra ngôn ngữ, chữ viết, đạo đức, pháp luật, khoa học, tôn giáo, văn học, nghệ thuật, những công cụ cho sinh hoạt hàng ngày về mặc, ăn ở và các phương thức sử dụng”.",
       "options": [
@@ -3961,7 +3976,7 @@
       "note": null
     },
     {
-      "id": 266,
+      "id": 267,
       "chapter": null,
       "text": "Theo Hồ Chí Minh, tính khoa học của nền văn hóa mới thể hiện ở tính hiện đại, tiên tiến, thuận với:",
       "options": [
@@ -3975,7 +3990,7 @@
       "note": null
     },
     {
-      "id": 267,
+      "id": 268,
       "chapter": null,
       "text": "Theo Hồ Chí Minh, đại đoàn kết dân tộc là nhiệm vụ hàng đầu của Đảng, đồng thời cũng là nhiệm vụ hàng đầu của:",
       "options": [
@@ -3989,7 +4004,7 @@
       "note": null
     },
     {
-      "id": 268,
+      "id": 269,
       "chapter": null,
       "text": "Trong tư tưởng Hồ Chí Minh, đại đoàn kết dân tộc là gì?",
       "options": [
@@ -4004,7 +4019,7 @@
       "note": null
     },
     {
-      "id": 269,
+      "id": 270,
       "chapter": null,
       "text": "Thực hành đạo đức cách mạng trong xã hội hiện nay, theo Hồ Chí Minh cần phải làm gì?",
       "options": [
@@ -4019,7 +4034,7 @@
       "note": null
     },
     {
-      "id": 270,
+      "id": 271,
       "chapter": null,
       "text": "Đâu là quan điểm của Hồ Chí Minh về xây dựng nhà nước có hiệu lực pháp lý mạnh mẽ?",
       "options": [
@@ -4034,7 +4049,7 @@
       "note": null
     },
     {
-      "id": 271,
+      "id": 272,
       "chapter": null,
       "text": "Theo Hồ Chí Minh, chế độ xã hội chủ nghĩa là chế độ do dân làm chủ, thì mỗi con người được coi là gì?",
       "options": [
@@ -4050,7 +4065,7 @@
       "warning": "Đáp án chưa chắc, bộ Quizlet chọn \"Một tế bào của xã hội\"."
     },
     {
-      "id": 272,
+      "id": 273,
       "chapter": null,
       "text": "Hãy chọn phương án trả lời đúng nhất: Theo Hồ Chí Minh, để tập hợp được mọi lực lượng vào khối đại đoàn kết toàn dân, cần phải làm gì?",
       "options": [
@@ -4065,7 +4080,7 @@
       "note": null
     },
     {
-      "id": 273,
+      "id": 274,
       "chapter": null,
       "text": "Điểm giống trong tư tưởng về xây dựng nhà nước của Hồ Chí Minh và các bậc tiền nhân trong lịch sử là gì?",
       "options": [
@@ -4080,7 +4095,7 @@
       "note": null
     },
     {
-      "id": 274,
+      "id": 275,
       "chapter": null,
       "text": "Điền cụm từ thích hợp vào dấu ba chấm. Theo quan điểm Hồ Chí Minh, xây dựng đạo đức mới, trước hết là thực hành đạo đức cách mạng, thực hành ...",
       "options": [
@@ -4095,7 +4110,7 @@
       "note": null
     },
     {
-      "id": 275,
+      "id": 276,
       "chapter": null,
       "text": "Đâu là phương án chính xác nhất và đầy đủ nhất theo quan điểm Hồ Chí Minh về văn hóa? Điều chỉnh lại câu hỏi: Đâu là phương án chính xác và đầy đủ nhất, theo quan điểm Hồ Chí Minh?",
       "options": [
@@ -4110,7 +4125,25 @@
       "note": null
     },
     {
-      "id": 276,
+      "id": 277,
+      "chapter": null,
+      "text": "Chế độ xã hội dưới sự lãnh đạo của Đảng Cộng sản và giai cấp công nhân, đánh đổ đế quốc và phong kiến; trên nền tảng công nông liên minh, nhân dân lao động làm chủ, nhân dân dân chủ chuyên chính theo tư tưởng Mác - Lênin, theo Hồ Chí Minh đó là:",
+      "options": [
+        "Chế độ dân chủ mới",
+        "Chế độ dân chủ nhân dân",
+        "Chế độ dân chủ xã hội chủ nghĩa",
+        "Chế độ chuyên chính vô sản"
+      ],
+      "answers": [
+        0,
+        2
+      ],
+      "note": "Chưa tìm thấy đoạn này trong giáo trình (đã xem chương II–V). Ý kiến thêm: nghiêng về \"Chế độ dân chủ mới\", Hồ Chí Minh định nghĩa trong \"Thường thức chính trị\" (1953). Chưa chắc chắn.",
+      "acceptAny": true,
+      "warning": "Đáp án chưa thống nhất: 1 bản chọn \"Chế độ dân chủ xã hội chủ nghĩa\"; 1 bản chọn \"Chế độ dân chủ mới\". Chọn một trong các đáp án đó đều tính đúng, nên tra lại."
+    },
+    {
+      "id": 278,
       "chapter": null,
       "text": "Hồ Chí Minh nhắc cán bộ nhà nước phải biết điều gì?",
       "options": [
@@ -4125,7 +4158,7 @@
       "note": null
     },
     {
-      "id": 277,
+      "id": 279,
       "chapter": null,
       "text": "Hồ Chí Minh nhắc cán bộ nhà nước phải biết làm điều gì?",
       "options": [
@@ -4140,7 +4173,7 @@
       "note": null
     },
     {
-      "id": 278,
+      "id": 280,
       "chapter": null,
       "text": "Hồ Chí Minh nhắc cán bộ nhà nước phải như thế nào?",
       "options": [
@@ -4155,7 +4188,7 @@
       "note": null
     },
     {
-      "id": 279,
+      "id": 281,
       "chapter": null,
       "text": "Theo Hồ Chí Minh, nhiệm vụ lịch sử của thời kỳ quá độ ở nước ta là gì?",
       "options": [
@@ -4170,7 +4203,7 @@
       "note": null
     },
     {
-      "id": 280,
+      "id": 282,
       "chapter": null,
       "text": "Theo Hồ Chí Minh, Nhà nước Việt Nam được xây dựng phải là nhà nước như thế nào?",
       "options": [
@@ -4185,7 +4218,7 @@
       "note": null
     },
     {
-      "id": 281,
+      "id": 283,
       "chapter": null,
       "text": "Theo Hồ Chí Minh, đạo đức là nhân tố tạo nên:",
       "options": [
@@ -4199,7 +4232,7 @@
       "note": null
     },
     {
-      "id": 282,
+      "id": 284,
       "chapter": null,
       "text": "Hồ Chí Minh công tác tại Viện nghiên cứu các vấn đề dân tộc và thuộc địa vào thời gian nào?",
       "options": [
@@ -4214,7 +4247,7 @@
       "note": null
     },
     {
-      "id": 283,
+      "id": 285,
       "chapter": null,
       "text": "Nguyễn Sinh Cung theo cha lần đầu tiên đến Huế vào thời gian nào?",
       "options": [
@@ -4229,7 +4262,7 @@
       "note": null
     },
     {
-      "id": 284,
+      "id": 286,
       "chapter": null,
       "text": "Đâu là nguyên tắc đoàn kết quốc tế trong tư tưởng Hồ Chí Minh?",
       "options": [
@@ -4244,7 +4277,7 @@
       "note": null
     },
     {
-      "id": 285,
+      "id": 287,
       "chapter": null,
       "text": "Đâu là nguyên tắc đoàn kết quốc tế trong tư tưởng Hồ Chí Minh?",
       "options": [
@@ -4259,7 +4292,7 @@
       "note": null
     },
     {
-      "id": 286,
+      "id": 288,
       "chapter": null,
       "text": "Trong tư tưởng Hồ Chí Minh, Mặt trận dân tộc thống nhất là nơi quy tụ mọi tổ chức và cá nhân yêu nước người Việt Nam, bao gồm cả những đối tượng nào?",
       "options": [
@@ -4274,7 +4307,7 @@
       "note": null
     },
     {
-      "id": 287,
+      "id": 289,
       "chapter": null,
       "text": "Nguyễn Tất Thành lấy tên là Nguyễn Ái Quốc vào thời gian nào?",
       "options": [
@@ -4289,7 +4322,7 @@
       "note": null
     },
     {
-      "id": 288,
+      "id": 290,
       "chapter": null,
       "text": "Hồ Chí Minh cho rằng quá độ lên chủ nghĩa xã hội ở Việt Nam phải tiến hành như thế nào?",
       "options": [
@@ -4304,7 +4337,7 @@
       "note": null
     },
     {
-      "id": 289,
+      "id": 291,
       "chapter": null,
       "text": "Hồ Chí Minh cho rằng:",
       "options": [
@@ -4318,7 +4351,7 @@
       "note": null
     },
     {
-      "id": 290,
+      "id": 292,
       "chapter": null,
       "text": "Quan điểm nào sau đây đúng với tư tưởng của Hồ Chí Minh?",
       "options": [
@@ -4333,7 +4366,7 @@
       "note": null
     },
     {
-      "id": 291,
+      "id": 293,
       "chapter": null,
       "text": "Theo Hồ Chí Minh, về bước đi trong thời kỳ quá độ, chúng ta phải:",
       "options": [
@@ -4348,7 +4381,7 @@
       "note": null
     },
     {
-      "id": 292,
+      "id": 294,
       "chapter": null,
       "text": "Đâu là luận điểm sai với tư tưởng Hồ Chí Minh khi Người nói về việc học?",
       "options": [
@@ -4363,7 +4396,7 @@
       "note": null
     },
     {
-      "id": 293,
+      "id": 295,
       "chapter": null,
       "text": "Dưới đây là một số luận điểm của Hồ Chí Minh về nhà nước vì dân. Luận điểm nào bị viết sai?",
       "options": [
@@ -4378,7 +4411,7 @@
       "note": null
     },
     {
-      "id": 294,
+      "id": 296,
       "chapter": null,
       "text": "Trong các tiền đề tư tưởng - lý luận, tiền đề nào trực tiếp quyết định bản chất tư tưởng Hồ Chí Minh?",
       "options": [
@@ -4393,7 +4426,7 @@
       "note": null
     },
     {
-      "id": 295,
+      "id": 297,
       "chapter": null,
       "text": "Dưới đây là một số luận điểm của Hồ Chí Minh trong việc xây dựng đường lối chính trị của Đảng, luận điểm nào bị viết sai?",
       "options": [
@@ -4408,7 +4441,7 @@
       "note": null
     },
     {
-      "id": 296,
+      "id": 298,
       "chapter": null,
       "text": "Hồ Chí Minh cho rằng giải phóng dân tộc là sự nghiệp của:",
       "options": [
@@ -4423,7 +4456,7 @@
       "note": null
     },
     {
-      "id": 297,
+      "id": 299,
       "chapter": null,
       "text": "Theo Hồ Chí Minh, cách mạng giải phóng dân tộc muốn thắng lợi phải do ai lãnh đạo?",
       "options": [
@@ -4438,7 +4471,7 @@
       "note": null
     },
     {
-      "id": 298,
+      "id": 300,
       "chapter": null,
       "text": "Đâu không phải là điểm giống nhau giữa chủ nghĩa xã hội và chủ nghĩa cộng sản theo Hồ Chí Minh?",
       "options": [
@@ -4453,7 +4486,7 @@
       "note": null
     },
     {
-      "id": 299,
+      "id": 301,
       "chapter": null,
       "text": "Theo Hồ Chí Minh, nguyên tắc phân phối chủ yếu trong chủ nghĩa xã hội là gì?",
       "options": [
@@ -4468,7 +4501,7 @@
       "note": null
     },
     {
-      "id": 300,
+      "id": 302,
       "chapter": null,
       "text": "Theo Hồ Chí Minh, để thực hiện được đoàn kết, cần xoá bỏ hết mọi thành kiến, cần phải (....) và giúp đỡ lẫn nhau cùng tiến bộ.",
       "options": [
@@ -4482,7 +4515,7 @@
       "note": null
     },
     {
-      "id": 301,
+      "id": 303,
       "chapter": null,
       "text": "Theo Hồ Chí Minh, văn hóa là đời sống tinh thần của xã hội, thuộc.",
       "options": [
@@ -4497,7 +4530,7 @@
       "note": null
     },
     {
-      "id": 302,
+      "id": 304,
       "chapter": null,
       "text": "Theo Hồ Chí Minh, mâu thuẫn chủ yếu ở thuộc địa, không thể điều hòa được là gì?",
       "options": [
@@ -4512,7 +4545,7 @@
       "note": null
     },
     {
-      "id": 303,
+      "id": 305,
       "chapter": null,
       "text": "Trong tư tưởng Hồ Chí Minh, mối quan hệ giữa Đảng và Mặt trận được xác định là mối quan hệ:",
       "options": [
@@ -4527,7 +4560,7 @@
       "note": null
     },
     {
-      "id": 304,
+      "id": 306,
       "chapter": null,
       "text": "Chủ nghĩa nào sau đây ảnh hưởng đến sự hình thành tư tưởng Hồ Chí Minh?",
       "options": [
@@ -4542,7 +4575,7 @@
       "note": null
     },
     {
-      "id": 305,
+      "id": 307,
       "chapter": null,
       "text": "Theo Hồ Chí Minh, trong thời kỳ quá độ, phải ưu tiên phát triển thành phần kinh tế nào?",
       "options": [
@@ -4557,7 +4590,7 @@
       "note": null
     },
     {
-      "id": 306,
+      "id": 308,
       "chapter": null,
       "text": "“Tinh thần yêu nước chân chính khác hẳn với tinh thần \"vị quốc\" của bọn đế quốc phản động. Nó là một bộ phận của tinh thần quốc tế” là câu nói được Hồ Chí Minh khẳng định trong Báo cáo chính trị của Đại hội đại biểu toàn quốc lần thứ mấy?",
       "options": [
@@ -4572,7 +4605,7 @@
       "note": null
     },
     {
-      "id": 307,
+      "id": 309,
       "chapter": null,
       "text": "Điền vào chỗ trống. “Đại đoàn kết dân tộc là....của cách mạng”.",
       "options": [
@@ -4587,7 +4620,7 @@
       "note": null
     },
     {
-      "id": 308,
+      "id": 310,
       "chapter": null,
       "text": "Theo Hồ Chí Minh nhân tố nào sau đây quyết định thành công của thời kỳ quá độ lên chủ nghĩa xã hội?",
       "options": [
@@ -4602,7 +4635,7 @@
       "note": null
     },
     {
-      "id": 309,
+      "id": 311,
       "chapter": null,
       "text": "Theo Hồ Chí Minh, đánh giá cán bộ cần phải như thế nào?",
       "options": [
@@ -4617,7 +4650,7 @@
       "note": null
     },
     {
-      "id": 310,
+      "id": 312,
       "chapter": null,
       "text": "(Choose 2 answers) Theo Hồ Chí Minh, tại sao phải đoàn kết quốc tế?",
       "options": [
@@ -4633,7 +4666,7 @@
       "note": null
     },
     {
-      "id": 311,
+      "id": 313,
       "chapter": null,
       "text": "Cụ Hoàng Thị Loan đã có đức tính gì ảnh hưởng tới Hồ Chí Minh?",
       "options": [
@@ -4648,7 +4681,7 @@
       "note": null
     },
     {
-      "id": 312,
+      "id": 314,
       "chapter": null,
       "text": "Trong các luận điểm sau đây về văn hóa, luận điểm nào Hồ Chí Minh nói về tính chất của nền văn hóa?",
       "options": [
@@ -4663,7 +4696,7 @@
       "note": null
     },
     {
-      "id": 313,
+      "id": 315,
       "chapter": null,
       "text": "Theo Hồ Chí Minh, trình độ văn hóa của nhân dân nâng cao sẽ giúp cho chúng ta đẩy mạnh công cuộc gì?",
       "options": [
@@ -4678,7 +4711,7 @@
       "note": null
     },
     {
-      "id": 314,
+      "id": 316,
       "chapter": null,
       "text": "Theo Hồ Chí Minh, đạo đức mới chỉ có thể được xây dựng trên cơ sở sự tự giác tu dưỡng đạo đức của mỗi người thông qua hoạt động thực tiễn, phải kiên trì rèn luyện như việc gì?",
       "options": [
@@ -4693,7 +4726,7 @@
       "note": null
     },
     {
-      "id": 315,
+      "id": 317,
       "chapter": null,
       "text": "Hồ Chí Minh cho rằng đoàn kết có ý nghĩa thế nào?",
       "options": [
@@ -4708,7 +4741,7 @@
       "note": null
     },
     {
-      "id": 316,
+      "id": 318,
       "chapter": null,
       "text": "Khi bàn về vấn đề đại đoàn kết toàn dân tộc, Hồ Chí Minh đi đến kết luận có tính tổng kết: “Đoàn kết, đoàn kết, đại đoàn kết. Thành công, thành công, đại thành công”. Ý nghĩa của tổng kết này là gì?",
       "options": [
@@ -4723,7 +4756,7 @@
       "note": null
     },
     {
-      "id": 317,
+      "id": 319,
       "chapter": null,
       "text": "Theo Hồ Chí Minh, đặc trưng nổi bật về chính trị của chủ nghĩa xã hội là gì?",
       "options": [
@@ -4738,7 +4771,7 @@
       "note": null
     },
     {
-      "id": 318,
+      "id": 320,
       "chapter": null,
       "text": "Hồ Chí Minh cho rằng đoàn kết quốc tế cần phải làm gì?",
       "options": [
@@ -4753,7 +4786,7 @@
       "note": null
     },
     {
-      "id": 319,
+      "id": 321,
       "chapter": null,
       "text": "Đâu là thực chất của vấn đề dân tộc thuộc địa trong tư tưởng Hồ Chí Minh?",
       "options": [
@@ -4768,7 +4801,7 @@
       "note": null
     },
     {
-      "id": 320,
+      "id": 322,
       "chapter": null,
       "text": "Theo Hồ Chí Minh, “người cách mạng phải có [...], không có [...] thì dù tài giỏi mấy cũng không lãnh đạo được nhân dân”. Cụm từ nào còn thiếu trong dấu [...]?",
       "options": [
@@ -4783,7 +4816,7 @@
       "note": null
     },
     {
-      "id": 321,
+      "id": 323,
       "chapter": null,
       "text": "Theo Hồ Chí Minh, “người cách mạng phải có [...] thì mới gánh được nặng và đi được xa”. Từ nào còn thiếu trong dấu [...]?",
       "options": [
@@ -4798,7 +4831,7 @@
       "note": null
     },
     {
-      "id": 322,
+      "id": 324,
       "chapter": null,
       "text": "Theo Hồ Chí Minh, vai trò của nhân dân là gì?",
       "options": [
@@ -4813,7 +4846,22 @@
       "note": null
     },
     {
-      "id": 323,
+      "id": 325,
+      "chapter": null,
+      "text": "Sức mạnh dân tộc trong tư tưởng Hồ Chí Minh bao gồm những thành tố nào?",
+      "options": [
+        "Chủ nghĩa yêu nước và văn hóa truyền thống Việt Nam Chủ nghĩa yêu nước và truyền thống văn hóa Việt Nam; tinh thần đoàn kết, ý thức đấu tranh cho độc lập, tự do; và tinh thần quốc tế vô sản",
+        "Tinh thần đoàn kết, ý thức đấu tranh cho độc lập, tự do",
+        "Ý chí tự lực, tự cường và tinh thần quốc tế vô sản",
+        "Chủ nghĩa yêu nước và truyền thống văn hóa Việt Nam; tinh thần đoàn kết, ý thức đấu tranh cho độc lập, tự do; và ý chí tự lực, tự cường"
+      ],
+      "answers": [
+        3
+      ],
+      "note": "Giáo trình Tư tưởng Hồ Chí Minh tr.107: \"Sức mạnh dân tộc… trước hết là sức mạnh của chủ nghĩa yêu nước và ý thức tự lực, tự cường dân tộc; sức mạnh của tinh thần đoàn kết; của ý chí đấu tranh anh dũng, bất khuất cho độc lập, tự do\". \"Tinh thần quốc tế vô sản\" thuộc sức mạnh thời đại."
+    },
+    {
+      "id": 326,
       "chapter": null,
       "text": "Theo Hồ Chí Minh, mục tiêu, lý tưởng của Đảng Cộng sản Việt Nam là gì?",
       "options": [
@@ -4828,7 +4876,7 @@
       "note": null
     },
     {
-      "id": 324,
+      "id": 327,
       "chapter": null,
       "text": "Luận điểm nào sau đây là sai với tư tưởng Hồ Chí Minh về chức năng cơ bản của văn hóa?",
       "options": [
@@ -4843,7 +4891,7 @@
       "note": null
     },
     {
-      "id": 325,
+      "id": 328,
       "chapter": null,
       "text": "Tác phẩm “Bản án chế độ thực dân Pháp” của Nguyễn Ái Quốc được xuất bản lần đầu tiên vào năm nào?",
       "options": [
@@ -4858,7 +4906,7 @@
       "note": null
     },
     {
-      "id": 326,
+      "id": 329,
       "chapter": null,
       "text": "“Chúng ta làm cách mệnh thì cũng phải liên lạc với tất cả những đảng cách mệnh trong thế giới để chống lại tư bản và đế quốc chủ nghĩa”. Câu đó được Nguyễn Ái Quốc viết trong tác phẩm nào?",
       "options": [
@@ -4873,7 +4921,7 @@
       "note": null
     },
     {
-      "id": 327,
+      "id": 330,
       "chapter": null,
       "text": "Nguyễn Ái Quốc đọc “Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa” vào thời gian nào?",
       "options": [
@@ -4888,7 +4936,7 @@
       "note": null
     },
     {
-      "id": 328,
+      "id": 331,
       "chapter": null,
       "text": "Lực lượng làm nền tảng cho khối đại đoàn kết dân tộc theo tư tưởng Hồ Chí Minh là gì?",
       "options": [
@@ -4903,7 +4951,7 @@
       "note": null
     },
     {
-      "id": 329,
+      "id": 332,
       "chapter": null,
       "text": "Hồ Chí Minh đến với chủ nghĩa Mác - Lênin và trở thành người cộng sản Việt Nam đầu tiên vào thời gian nào?",
       "options": [
@@ -4918,7 +4966,7 @@
       "note": null
     },
     {
-      "id": 330,
+      "id": 333,
       "chapter": null,
       "text": "Chọn câu trả lời đúng nhất với tư tưởng Hồ Chí Minh về vai trò của đại đoàn kết dân tộc?",
       "options": [
@@ -4933,7 +4981,7 @@
       "note": null
     },
     {
-      "id": 331,
+      "id": 334,
       "chapter": null,
       "text": "Tư tưởng Hồ Chí Minh được hình thành và phát triển qua mấy giai đoạn?",
       "options": [
@@ -4948,7 +4996,7 @@
       "note": null
     },
     {
-      "id": 332,
+      "id": 335,
       "chapter": null,
       "text": "Tư tưởng Hồ Chí Minh được hình thành trong bối cảnh nào?",
       "options": [
@@ -4963,7 +5011,7 @@
       "note": null
     },
     {
-      "id": 333,
+      "id": 336,
       "chapter": null,
       "text": "Đoàn kết quốc tế theo tư tưởng Hồ Chí Minh được xác định có vai trò như thế nào? Đại đoàn kết quốc tế trong tư tưởng Hồ Chí Minh được xác định là:",
       "options": [
@@ -4978,7 +5026,7 @@
       "note": null
     },
     {
-      "id": 334,
+      "id": 337,
       "chapter": null,
       "text": "Quan điểm nào sau đây thuộc vấn đề công tác cán bộ theo tư tưởng Hồ Chí Minh?",
       "options": [
@@ -4993,7 +5041,7 @@
       "note": null
     },
     {
-      "id": 335,
+      "id": 338,
       "chapter": null,
       "text": "Trong giai đoạn 1923 - 1924, Quảng Châu Trung Quốc được mệnh danh là:",
       "options": [
@@ -5008,7 +5056,7 @@
       "note": null
     },
     {
-      "id": 336,
+      "id": 339,
       "chapter": null,
       "text": "Phẩm chất nào dưới đây không có trong nhân tố chủ quan dẫn đến hình thành tư tưởng Hồ Chí Minh?",
       "options": [
@@ -5023,7 +5071,7 @@
       "note": null
     },
     {
-      "id": 337,
+      "id": 340,
       "chapter": null,
       "text": "Hồ Chí Minh cho rằng, nhà nước của dân, do dân và vì dân phải là nhà nước như thế nào?",
       "options": [
@@ -5038,7 +5086,7 @@
       "note": null
     },
     {
-      "id": 338,
+      "id": 341,
       "chapter": null,
       "text": "Hồ Chí Minh cho rằng đoàn kết toàn dân để làm gì?",
       "options": [
@@ -5053,7 +5101,7 @@
       "note": null
     },
     {
-      "id": 339,
+      "id": 342,
       "chapter": null,
       "text": "Theo Hồ Chí Minh, nền kinh tế mà chúng ta xây dựng phải được tạo lập trên cơ sở:",
       "options": [
@@ -5068,7 +5116,7 @@
       "note": null
     },
     {
-      "id": 340,
+      "id": 343,
       "chapter": null,
       "text": "Giai đoạn nào sau đây hình thành cơ bản tư tưởng Hồ Chí Minh trong việc tìm thấy con đường cứu nước, giải phóng dân tộc?",
       "options": [
@@ -5083,7 +5131,7 @@
       "note": null
     },
     {
-      "id": 341,
+      "id": 344,
       "chapter": null,
       "text": "Hồ Chí Minh được coi là linh hồn của cuộc kháng chiến chống Pháp trong giai đoạn nào?",
       "options": [
@@ -5098,7 +5146,7 @@
       "note": null
     },
     {
-      "id": 342,
+      "id": 345,
       "chapter": null,
       "text": "Từ nào còn thiếu trong khẳng định sau? Hồ Chí Minh cho rằng: “Người cách mạng phải có (...) làm nền tảng, mới hoàn thành được nhiệm vụ cách mạng vẻ vang”.",
       "options": [
@@ -5113,7 +5161,7 @@
       "note": null
     },
     {
-      "id": 343,
+      "id": 346,
       "chapter": null,
       "text": "Khi nói về mặt trận, Hồ Chí Minh cho rằng: Khi nói về mặt trận, Hồ Chí Minh cho rằng mặt trận phải được xây dựng như thế nào?",
       "options": [
@@ -5128,7 +5176,7 @@
       "note": null
     },
     {
-      "id": 344,
+      "id": 347,
       "chapter": null,
       "text": "Khi nói về điều kiện hình thành tư tưởng Hồ Chí Minh, điều kiện nào bị viết sai?",
       "options": [
@@ -5143,7 +5191,7 @@
       "note": null
     },
     {
-      "id": 345,
+      "id": 348,
       "chapter": null,
       "text": "Nguyễn Tất Thành lên tàu Amiran Latusơ Tơrêvin ra đi tìm đường cứu nước tại đâu? Vào thời gian nào?",
       "options": [
@@ -5158,7 +5206,7 @@
       "note": null
     },
     {
-      "id": 346,
+      "id": 349,
       "chapter": null,
       "text": "Theo Hồ Chí Minh, đâu là kẻ thù hung ác nhất của chủ nghĩa xã hội?",
       "options": [
@@ -5173,7 +5221,7 @@
       "note": null
     },
     {
-      "id": 347,
+      "id": 350,
       "chapter": null,
       "text": "Theo tư tưởng Hồ Chí Minh, để phát huy động lực con người, Đảng cần phải làm gì?",
       "options": [
@@ -5188,7 +5236,7 @@
       "note": null
     },
     {
-      "id": 348,
+      "id": 351,
       "chapter": null,
       "text": "Theo Hồ Chí Minh, nội dung nào không đúng để phát huy động lực con người?",
       "options": [
@@ -5203,7 +5251,7 @@
       "note": null
     },
     {
-      "id": 349,
+      "id": 352,
       "chapter": null,
       "text": "Tư tưởng văn hoá phương Tây nào sau đây ảnh hưởng đến sự hình thành tư tưởng dân chủ Hồ Chí Minh trước khi người ra đi tìm đường cứu nước?",
       "options": [
@@ -5218,7 +5266,22 @@
       "note": null
     },
     {
-      "id": 350,
+      "id": 353,
+      "chapter": null,
+      "text": "Theo Hồ Chí Minh, ưu điểm lớn nhất của chủ nghĩa Mác là gì?",
+      "options": [
+        "Bản chất cách mạng",
+        "Chủ nghĩa nhân đạo triệt để",
+        "Phương pháp làm việc biện chứng",
+        "Bản chất khoa học"
+      ],
+      "answers": [
+        2
+      ],
+      "note": "Giáo trình Tư tưởng Hồ Chí Minh tr.26: \"Chủ nghĩa Mác có ưu điểm là phương pháp làm việc biện chứng\"."
+    },
+    {
+      "id": 354,
       "chapter": null,
       "text": "Liên minh giữa giai cấp công nhân, nông dân và tầng lớp trí thức là do yếu tố nào quyết định?",
       "options": [
@@ -5233,7 +5296,7 @@
       "note": null
     },
     {
-      "id": 351,
+      "id": 355,
       "chapter": null,
       "text": "Yếu tố nào không nằm trong Mặt trận dân tộc thống nhất?",
       "options": [
@@ -5248,7 +5311,7 @@
       "note": null
     },
     {
-      "id": 352,
+      "id": 356,
       "chapter": null,
       "text": "Trong quá trình lãnh đạo nhà nước, Hồ Chí Minh không nhắc đến việc cần phải đề phòng và khắc phục biểu hiện nào sau đây?",
       "options": [
@@ -5263,7 +5326,7 @@
       "note": null
     },
     {
-      "id": 353,
+      "id": 357,
       "chapter": null,
       "text": "Theo Hồ Chí Minh, “chế độ ta là chế độ dân chủ, nghĩa là [...] làm chủ”. Từ nào còn thiếu trong dấu [...]?",
       "options": [
@@ -5278,7 +5341,7 @@
       "note": null
     },
     {
-      "id": 354,
+      "id": 358,
       "chapter": null,
       "text": "Giai đoạn vượt qua thử thách, kiên trì con đường đã xác định cho cách mạng Việt Nam của Hồ Chí Minh được tính từ năm nào đến năm nào?",
       "options": [
@@ -5293,7 +5356,7 @@
       "note": null
     },
     {
-      "id": 355,
+      "id": 359,
       "chapter": null,
       "text": "Đâu là quan niệm về Con người của Hồ Chí Minh?",
       "options": [
@@ -5308,7 +5371,7 @@
       "note": null
     },
     {
-      "id": 356,
+      "id": 360,
       "chapter": null,
       "text": "Theo Hồ Chí Minh, ưu điểm lớn nhất của học thuyết Khổng Tử là gì?",
       "options": [
@@ -5323,7 +5386,7 @@
       "note": null
     },
     {
-      "id": 357,
+      "id": 361,
       "chapter": null,
       "text": "Tư tưởng tôn giáo nào sau đây ảnh hưởng đến sự hình thành tư tưởng Hồ Chí Minh?",
       "options": [
@@ -5337,7 +5400,7 @@
       "note": null
     },
     {
-      "id": 358,
+      "id": 362,
       "chapter": null,
       "text": "Nguyễn Ái Quốc gửi bản “Yêu sách của nhân dân Việt Nam” tới Hội nghị Véc xay vào ngày, tháng, năm nào?",
       "options": [
@@ -5352,7 +5415,7 @@
       "note": null
     },
     {
-      "id": 359,
+      "id": 363,
       "chapter": null,
       "text": "Nguyễn Ái Quốc gửi bản “Bản yêu sách của nhân dân An Nam” tới Hội nghị Vécxây, đòi chính phủ Pháp thừa nhận các quyền tự do, dân chủ và bình đẳng của nhân dân Việt Nam vào thời gian nào?",
       "options": [
@@ -5367,7 +5430,7 @@
       "note": null
     },
     {
-      "id": 360,
+      "id": 364,
       "chapter": null,
       "text": "Việt Nam Độc lập Đồng minh được thành lập vào thời gian nào?",
       "options": [
@@ -5382,7 +5445,7 @@
       "note": null
     },
     {
-      "id": 361,
+      "id": 365,
       "chapter": null,
       "text": "Điểm khác nhau trong tư tưởng về xây dựng nhà nước của Hồ Chí Minh và các bậc tiền nhân trong lịch sử là gì?",
       "options": [
@@ -5397,7 +5460,7 @@
       "note": null
     },
     {
-      "id": 362,
+      "id": 366,
       "chapter": null,
       "text": "Theo Hồ Chí Minh, trong Nhà nước vì dân, từ Chủ tịch nước đến công chức bình thường đều phải làm công bộc, làm đầy tớ cho nhân dân chứ không phải làm:",
       "options": [
@@ -5412,7 +5475,7 @@
       "note": null
     },
     {
-      "id": 363,
+      "id": 367,
       "chapter": null,
       "text": "Hồ Chí Minh nhấn mạnh vấn đề nào sau đây trong quan hệ giữa cán bộ nhà nước với nhân dân?",
       "options": [
@@ -5427,7 +5490,7 @@
       "note": null
     },
     {
-      "id": 364,
+      "id": 368,
       "chapter": null,
       "text": "Hồ Chí Minh cho rằng mọi Cán bộ, Đảng viên phải thực hiện nguyên tắc:",
       "options": [
@@ -5441,7 +5504,7 @@
       "note": null
     },
     {
-      "id": 365,
+      "id": 369,
       "chapter": null,
       "text": "Luận điểm “Không có sự đồng tình ủng hộ của đại đa số nhân dân lao động đối với đội tiền phong của mình tức là đối với giai cấp vô sản, thì cách mạng vô sản không thể thực hiện được” là của ai?",
       "options": [
@@ -5456,7 +5519,7 @@
       "note": null
     },
     {
-      "id": 366,
+      "id": 370,
       "chapter": null,
       "text": "Hồ Chí Minh nhấn mạnh xây dựng nhà nước trong sạch vững mạnh cần phải:",
       "options": [
@@ -5470,7 +5533,7 @@
       "note": null
     },
     {
-      "id": 367,
+      "id": 371,
       "chapter": null,
       "text": "Chọn phương án trả lời không đúng với tư tưởng Hồ Chí Minh về nhà nước vì dân?",
       "options": [
@@ -5485,7 +5548,7 @@
       "note": null
     },
     {
-      "id": 368,
+      "id": 372,
       "chapter": null,
       "text": "Hồ Chí Minh tiếp thu tư tưởng về đạo đức của Nho giáo trong việc xây dựng, đổi mới, phát triển tư tưởng đạo đức trong công tác gì?",
       "options": [
@@ -5500,7 +5563,7 @@
       "note": null
     },
     {
-      "id": 369,
+      "id": 373,
       "chapter": null,
       "text": "Để đảm bảo thực hiện thắng lợi chủ nghĩa xã hội ở Việt Nam trong thời kỳ quá độ, theo Hồ Chí Minh phải làm gì?",
       "options": [
@@ -5515,7 +5578,7 @@
       "note": null
     },
     {
-      "id": 370,
+      "id": 374,
       "chapter": null,
       "text": "Đâu không phải là nguyên tắc xây dựng chủ nghĩa xã hội trong thời kỳ quá độ theo tư tưởng Hồ Chí Minh?",
       "options": [
@@ -5530,7 +5593,7 @@
       "note": null
     },
     {
-      "id": 371,
+      "id": 375,
       "chapter": null,
       "text": "Luận điểm: “Cách mệnh trước hết phải có cái gì? Trước hết phải có đảng cách mệnh, để trong thì vận động và tổ chức dân chúng, ngoài thì liên lạc với dân tộc bị áp bức và vô sản giai cấp ở mọi nơi. Đảng có vững thì cách mạng mới thành công, cũng như người cầm lái có vững thuyền mới chạy” được trích từ tác phẩm nào của Hồ Chí Minh?",
       "options": [
@@ -5545,7 +5608,7 @@
       "note": null
     },
     {
-      "id": 372,
+      "id": 376,
       "chapter": null,
       "text": "Luận điểm sáng tạo của Hồ Chí Minh về cách mạng thuộc địa dựa trên cơ sở nào?",
       "options": [
@@ -5560,7 +5623,7 @@
       "note": null
     },
     {
-      "id": 373,
+      "id": 377,
       "chapter": null,
       "text": "Nội dung nào sau đây thuộc luận điểm sáng tạo của Hồ Chí Minh về vấn đề Đảng cộng sản?",
       "options": [
@@ -5575,7 +5638,7 @@
       "warning": "Đáp án chưa chắc, bộ Quizlet chọn \"Về nguyên tắc xây dựng Đảng Cộng sản Việt Nam\"."
     },
     {
-      "id": 374,
+      "id": 378,
       "chapter": null,
       "text": "Theo Hồ Chí Minh, mọi người phải hiểu và tuyệt đối chấp hành pháp luật, bất kể người đó giữ cương vị nào. Vì thần linh pháp quyền là:",
       "options": [
@@ -5589,7 +5652,7 @@
       "note": null
     },
     {
-      "id": 375,
+      "id": 379,
       "chapter": null,
       "text": "Vận dụng tư tưởng Hồ Chí Minh trong chiến lược đoàn kết quốc tế thì bộ phận nào là hạt nhân đoàn kết dân tộc và đoàn kết quốc tế?",
       "options": [
@@ -5604,7 +5667,7 @@
       "note": null
     },
     {
-      "id": 376,
+      "id": 380,
       "chapter": null,
       "text": "Phạm vi vận dụng tư tưởng Hồ Chí Minh là đối tượng nào?",
       "options": [
@@ -5619,7 +5682,7 @@
       "note": null
     },
     {
-      "id": 377,
+      "id": 381,
       "chapter": null,
       "text": "Nội dung nào không đúng về giá trị lý luận và thực tiễn của Tư tưởng Hồ Chí Minh về vấn đề dân tộc và cách mạng giải phóng dân tộc?",
       "options": [
@@ -5634,7 +5697,7 @@
       "note": null
     },
     {
-      "id": 378,
+      "id": 382,
       "chapter": null,
       "text": "Theo Hồ Chí Minh, cách mạng giải phóng dân tộc muốn thắng lợi phải có cái gì?",
       "options": [
@@ -5649,7 +5712,7 @@
       "note": null
     },
     {
-      "id": 379,
+      "id": 383,
       "chapter": null,
       "text": "Theo Hồ Chí Minh, nhà nước do dân thể hiện ở chỗ nào?",
       "options": [
@@ -5665,7 +5728,7 @@
       "warning": "Đáp án chưa chắc, bộ Quizlet chọn \"Do nhân dân kiểm soát\"."
     },
     {
-      "id": 380,
+      "id": 384,
       "chapter": null,
       "text": "Trong nghiên cứu tư tưởng Hồ Chí Minh, cần quán triệt quan điểm nào dưới đây?",
       "options": [
@@ -5680,7 +5743,7 @@
       "note": null
     },
     {
-      "id": 381,
+      "id": 385,
       "chapter": null,
       "text": "Quan điểm nào dưới đây thuộc về bản chất của chủ nghĩa xã hội trong tư tưởng Hồ Chí Minh như thế nào?",
       "options": [
@@ -5695,7 +5758,7 @@
       "note": null
     },
     {
-      "id": 382,
+      "id": 386,
       "chapter": null,
       "text": "Theo Hồ Chí Minh, nhà nước vì dân là nhà nước như thế nào? Theo Hồ Chí Minh, nhà nước vì dân là:",
       "options": [
@@ -5709,7 +5772,7 @@
       "note": null
     },
     {
-      "id": 383,
+      "id": 387,
       "chapter": null,
       "text": "Theo Hồ Chí Minh, Nhà nước vì dân là một Nhà nước lấy lợi ích chính đáng của nhân dân làm mục tiêu, tất cả đều vì lợi ích của nhân dân, ngoài ra:",
       "options": [
@@ -5723,7 +5786,7 @@
       "note": null
     },
     {
-      "id": 384,
+      "id": 388,
       "chapter": null,
       "text": "Quan điểm nào dưới đây thuộc về bản chất của CNXH trong tư tưởng Hồ Chí Minh?",
       "options": [
@@ -5738,7 +5801,7 @@
       "note": null
     },
     {
-      "id": 385,
+      "id": 389,
       "chapter": null,
       "text": "Nguyên tắc cơ bản nào sau đây cần phải quán triệt trong nghiên cứu tư tưởng Hồ Chí Minh?",
       "options": [
@@ -5752,7 +5815,7 @@
       "note": null
     },
     {
-      "id": 386,
+      "id": 390,
       "chapter": null,
       "text": "Tiền đề tư tưởng, lí luận dẫn đến sự hình thành tư tưởng Hồ Chí Minh là:",
       "options": [
@@ -5767,7 +5830,7 @@
       "note": null
     },
     {
-      "id": 387,
+      "id": 391,
       "chapter": null,
       "text": "Nguyên tắc cơ bản trong nghiên cứu tư tưởng Hồ Chí Minh là gì?",
       "options": [
@@ -5782,7 +5845,7 @@
       "note": null
     },
     {
-      "id": 388,
+      "id": 392,
       "chapter": null,
       "text": "Đâu là đáp án đúng nhất trong các phương án bên dưới?",
       "options": [
@@ -5797,7 +5860,7 @@
       "note": null
     },
     {
-      "id": 389,
+      "id": 393,
       "chapter": null,
       "text": "Theo văn kiện Đại hội XI của Đảng Cộng sản Việt Nam (2011). Tư tưởng Hồ Chí Minh là tư tưởng về những vấn đề gì?",
       "options": [
@@ -5812,7 +5875,7 @@
       "note": null
     },
     {
-      "id": 390,
+      "id": 394,
       "chapter": null,
       "text": "Lực lượng đoàn kết quốc tế theo Hồ Chí Minh cần phải đoàn kết với đối tượng nào?",
       "options": [
@@ -5827,7 +5890,7 @@
       "note": null
     },
     {
-      "id": 391,
+      "id": 395,
       "chapter": null,
       "text": "Nói về đạo đức cách mạng, Hồ Chí Minh chỉ rõ: “Vì muốn giải phóng cho dân tộc, giải phóng cho loài người là một công việc to tát, mà tự mình không có đạo đức, không có căn bản, tự mình đã hủ hóa, xấu xa thì làm nổi việc gì”. Câu nói trên của Hồ Chí Minh đề cập đến vấn đề gì sau đây?",
       "options": [
@@ -5842,7 +5905,7 @@
       "note": null
     },
     {
-      "id": 392,
+      "id": 396,
       "chapter": null,
       "text": "Điền vào chỗ trống: Đại hội đại biểu toàn quốc lần thứ XI của Đảng Cộng sản Việt Nam đưa ra định nghĩa: “Tư tưởng Hồ Chí Minh là... toàn diện sâu sắc về những vấn đề cơ bản của cách mạng Việt Nam”",
       "options": [
@@ -5857,7 +5920,7 @@
       "note": null
     },
     {
-      "id": 393,
+      "id": 397,
       "chapter": null,
       "text": "Truyền thống nào của dân tộc Việt Nam là nguồn gốc hình thành tư tưởng Hồ Chí Minh?",
       "options": [
@@ -5872,7 +5935,7 @@
       "note": null
     },
     {
-      "id": 394,
+      "id": 398,
       "chapter": null,
       "text": "Theo quan điểm của Hồ Chí Minh, phẩm chất đạo đức nào là quan trọng nhất, bao trùm nhất, chi phối các phẩm chất khác?",
       "options": [
@@ -5887,7 +5950,7 @@
       "note": null
     },
     {
-      "id": 395,
+      "id": 399,
       "chapter": null,
       "text": "Hồ Chí Minh cho rằng phát triển giáo dục để làm gì?",
       "options": [
@@ -5902,7 +5965,7 @@
       "note": null
     },
     {
-      "id": 396,
+      "id": 400,
       "chapter": null,
       "text": "Theo quan điểm của Hồ Chí Minh, nội dung xây dựng con người cần quan tâm xây dựng con người toàn diện như thế nào?",
       "options": [
@@ -5917,7 +5980,7 @@
       "note": null
     },
     {
-      "id": 397,
+      "id": 401,
       "chapter": null,
       "text": "Theo Hồ Chí Minh, động lực chủ yếu để phát triển đất nước là gì?",
       "options": [
@@ -5932,7 +5995,7 @@
       "note": null
     },
     {
-      "id": 398,
+      "id": 402,
       "chapter": null,
       "text": "Theo Hồ Chí Minh, Liêm là luôn tôn trọng của công và của dân, đồng thời phải như thế nào?",
       "options": [
@@ -5947,7 +6010,7 @@
       "note": null
     },
     {
-      "id": 399,
+      "id": 403,
       "chapter": null,
       "text": "Theo tư tưởng Hồ Chí Minh, đại đoàn kết dân tộc được xác định là nhiệm vụ như thế nào?",
       "options": [
@@ -5962,7 +6025,7 @@
       "note": null
     },
     {
-      "id": 400,
+      "id": 404,
       "chapter": null,
       "text": "Trong tư tưởng Hồ Chí Minh, nhân dân được xác định vị trí như thế nào của cách mạng?",
       "options": [
@@ -5977,7 +6040,7 @@
       "note": null
     },
     {
-      "id": 401,
+      "id": 405,
       "chapter": null,
       "text": "Hồ Chí Minh cho rằng xây dựng văn hóa mới trước hết cần phải làm gì?",
       "options": [
@@ -5993,7 +6056,7 @@
       "warning": "Đáp án chưa chắc, bộ Quizlet chọn \"Phải xây dựng xã hội dân chủ\"."
     },
     {
-      "id": 402,
+      "id": 406,
       "chapter": null,
       "text": "Khi nói về Hồ Chí Minh, báo Uruquay viết:",
       "options": [
@@ -6007,7 +6070,7 @@
       "note": null
     },
     {
-      "id": 403,
+      "id": 407,
       "chapter": null,
       "text": "Theo Hồ Chí Minh, người cách mạng phải có đạo đức, không có đạo đức thì như thế nào? Theo Hồ Chí Minh, người cách mạng phải có đạo đức, không có đạo đức thì sẽ như thế nào?",
       "options": [
@@ -6022,7 +6085,7 @@
       "note": null
     },
     {
-      "id": 404,
+      "id": 408,
       "chapter": null,
       "text": "Theo Hồ Chí Minh, phải kiên quyết khắc phục kịp thời các phản động lực trong con người và tổ chức. Đó là:",
       "options": [
@@ -6037,7 +6100,7 @@
       "note": null
     },
     {
-      "id": 405,
+      "id": 409,
       "chapter": null,
       "text": "Tác phẩm đầu tiên của Hồ Chí Minh đề cập đến đạo đức cách mạng là tác phẩm nào?",
       "options": [
@@ -6052,7 +6115,7 @@
       "note": null
     },
     {
-      "id": 406,
+      "id": 410,
       "chapter": null,
       "text": "Theo Hồ Chí Minh, vi trùng rất độc này đẻ ra... không dám đổi mới sáng tạo. Người đang đề cập đến vấn đề gì?",
       "options": [
@@ -6067,7 +6130,7 @@
       "note": null
     },
     {
-      "id": 407,
+      "id": 411,
       "chapter": null,
       "text": "Hồ Chí Minh cho rằng khuyết điểm của thanh niên là gì?",
       "options": [
@@ -6082,7 +6145,7 @@
       "note": null
     },
     {
-      "id": 408,
+      "id": 412,
       "chapter": null,
       "text": "Theo Hồ Chí Minh, trung với nước là tuyệt đối trung thành với sự nghiệp dựng nước và giữ nước, trung thành với con đường đi lên của đất nước; là suốt đời phấn đấu cho ai?",
       "options": [
@@ -6097,7 +6160,7 @@
       "note": null
     },
     {
-      "id": 409,
+      "id": 413,
       "chapter": null,
       "text": "Hồ Chí Minh cho rằng cán bộ muốn hướng dẫn nhân dân phải như thế nào?",
       "options": [
@@ -6112,7 +6175,7 @@
       "note": null
     },
     {
-      "id": 410,
+      "id": 414,
       "chapter": null,
       "text": "Lối sống ích kỷ, chỉ biết có riêng mình, thu vén cho riêng mình, chỉ thấy công lao của mình mà quên công lao của người khác. Theo Hồ Chí Minh là gì?",
       "options": [
@@ -6127,7 +6190,7 @@
       "note": null
     },
     {
-      "id": 411,
+      "id": 415,
       "chapter": null,
       "text": "Hồ Chí Minh cho rằng văn hóa có tính:",
       "options": [
@@ -6141,7 +6204,7 @@
       "note": null
     },
     {
-      "id": 412,
+      "id": 416,
       "chapter": null,
       "text": "Trong tư tưởng Hồ Chí Minh, đại đoàn kết dân tộc phải biến thành sức mạnh vật chất, trở thành lực lượng vật chất có tổ chức. Tổ chức đó chính là: Để có thể biến sức mạnh tinh thần đoàn kết thành sức mạnh vật chất, theo Hồ Chí Minh cần xây dựng tổ chức nào?",
       "options": [
@@ -6156,7 +6219,7 @@
       "note": null
     },
     {
-      "id": 413,
+      "id": 417,
       "chapter": null,
       "text": "Theo Hồ Chí Minh, chí công vô tư là nêu cao chủ nghĩa tập thể, trừ bỏ vấn đề gì?",
       "options": [
@@ -6171,7 +6234,7 @@
       "note": null
     },
     {
-      "id": 414,
+      "id": 418,
       "chapter": null,
       "text": "Theo Tư tưởng Hồ Chí Minh, văn hóa có mấy chức năng chủ yếu?",
       "options": [
@@ -6186,7 +6249,7 @@
       "note": null
     },
     {
-      "id": 415,
+      "id": 419,
       "chapter": null,
       "text": "Hồ Chí Minh cho rằng xây dựng nhà nước trong sạch vững mạnh cần phải làm gì?",
       "options": [
@@ -6200,7 +6263,7 @@
       "note": null
     },
     {
-      "id": 416,
+      "id": 420,
       "chapter": null,
       "text": "Hồ Chí Minh nhìn nhận con người như điều gì? Con người trong quan điểm của Hồ Chí Minh được nhìn nhận như một:",
       "options": [
@@ -6215,7 +6278,7 @@
       "note": null
     },
     {
-      "id": 417,
+      "id": 421,
       "chapter": null,
       "text": "Hồ Chí Minh cho rằng:",
       "options": [
@@ -6229,7 +6292,7 @@
       "note": null
     },
     {
-      "id": 418,
+      "id": 422,
       "chapter": null,
       "text": "Theo Hồ Chí Minh cho rằng đạo đức cách mạng không phải là điều gì?",
       "options": [
@@ -6244,7 +6307,7 @@
       "note": null
     },
     {
-      "id": 419,
+      "id": 423,
       "chapter": null,
       "text": "Hồ Chí Minh chỉ ra nguyên tắc xây dựng mặt trận là gì?",
       "options": [

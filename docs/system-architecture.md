@@ -59,7 +59,8 @@ Mỗi môn 1 file, cùng schema. Web chỉ tải file của môn đang chọn.
 - `chapter`: `1 | 2 | 3 | null` (HCM luôn `null`).
 - `answers`: mảng index phương án đúng; >1 phần tử = câu nhiều đáp án.
 - `note`: ghi chú sau đáp án (vd "cả A và B đều đúng").
-- `warning` (tùy chọn): câu nguồn có vấn đề, giữ nguyên chữ; web hiện nút `!` đỏ, rê chuột/chạm để xem ghi chú. Quizlet: `tools/quizlet-question-warnings.json` (danh sách: `docs/plan/hcm202-quizlet-flagged-questions.txt`). Tổng hợp kì 9: `tools/docx-question-warnings.json` (10 câu HCM lệch đáp án với Quizlet).
+- `warning` (tùy chọn): câu nguồn có vấn đề, giữ nguyên chữ; web hiện nút `!` đỏ, rê chuột/chạm để xem ghi chú. Quizlet: `tools/quizlet-question-warnings.json` (danh sách: `docs/plan/hcm202-quizlet-flagged-questions.txt`). Tổng hợp kì 9: `tools/docx-question-warnings.json` (10 câu HCM lệch đáp án với Quizlet; thêm `note` = ý kiến đối chiếu giáo trình).
+- `acceptAny` (tùy chọn): câu mà các bản docx ghi đáp án khác nhau (còn 2 câu: VNR 29, HCM 277; `tools/docx_conflict_questions.py`. 6 câu khác đã chốt theo giáo trình trong `tools/answer-overrides.json`, trích dẫn trang ở `note`). `answers` = mọi đáp án các bản đã chọn, chọn 1 trong số đó là đúng; `warning` ghi bao nhiêu bản chọn gì. Điền `tools/answer-overrides.json` để chốt 1 đáp án.
 
 ## Script chuyển đổi docx → JSON
 
@@ -90,12 +91,9 @@ Một môn có thể có nhiều nguồn, **không gộp, không bỏ trùng ch�
 
 | Môn | Nguồn | File | Số câu |
 |---|---|---|---|
-| VNR202 | Tổng hợp kì 9 (docx) | `vnr202-questions.json` | 478 |
-| HCM202 | Tổng hợp kì 9 (docx) | `hcm202-questions.json` | 419 |
+| VNR202 | Tổng hợp kì 9 (docx) | `vnr202-questions.json` | 482 |
+| HCM202 | Tổng hợp kì 9 (docx) | `hcm202-questions.json` | 423 |
 | HCM202 | Quizlet 675 câu (PDF) | `hcm202-quizlet-questions.json` | 675 |
-| VNR202, HCM202 | Xung đột (cần tra) | `<môn>-conflict-questions.json` | 4 + 4 |
-
-Nguồn "Xung đột": câu mà các bản trong docx ghi đáp án khác nhau (bị loại khỏi bộ chính, không có override trong `tools/answer-overrides.json`). Sinh bởi `tools/docx_conflict_questions.py`: `answers` = mọi đáp án các bản đã chọn, `acceptAny: true` = chọn 1 trong số đó là tính đúng (xem `js/answer-checker.js`), `warning` ghi bao nhiêu bản chọn phương án nào. Khi điền override, câu tự chuyển về bộ chính.
 
 `tools/convert-quizlet-pdf-to-questions-json.py` (Python + `pymupdf`), cho PDF in từ Quizlet (2 cột):
 - Cột phải dòng chỉ có chữ cái (`A`, `c`, `AB`…) = đáp án, đánh dấu đầu thẻ. Cột trái từ đó tới thẻ sau = câu hỏi + phương án.
@@ -109,6 +107,7 @@ Nguồn "Xung đột": câu mà các bản trong docx ghi đáp án khác nhau (
 {
   mode: "practice" | "exam",
   questionIds: [12, 87, ...],      // thứ tự câu trong phiên
+  bankSize: 482,                   // số câu của bộ lúc tạo phiên; bộ đổi số câu => bỏ phiên cũ (id = vị trí, có thể lệch)
   optionOrder: { 12: [2,0,3,1] },  // chỉ exam: thứ tự phương án đã xáo
   responses: { 12: [1] },          // id → index đã chọn (practice: khóa ngay; exam: sửa được tới khi nộp)
   currentIndex: 0,
