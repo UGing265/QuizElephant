@@ -2,6 +2,8 @@
 .card { background: var(--md-sys-color-surface-container); border-radius: var(--md-sys-shape-corner-medium); padding: 16px; }
 .q-text { font: 500 16px/24px Roboto, sans-serif; margin-bottom: 16px; overflow-wrap: anywhere; }
 .hint { color: var(--md-sys-color-on-surface-variant); font: 500 12px/16px Roboto, sans-serif; margin: -8px 0 12px; }
+.q-flag { color: var(--md-sys-color-error); font-weight: 500; }
+.q-warning { margin: -8px 0 12px; padding: 8px 12px; border-radius: var(--md-sys-shape-corner-small); background: var(--md-sys-color-error-container); color: var(--md-sys-color-on-error-container); font-size: 13px; line-height: 18px; }
 .options { display: flex; flex-direction: column; gap: 8px; }
 .option {
   display: flex; align-items: center; gap: 12px; width: 100%; min-height: 48px; padding: 12px 16px;

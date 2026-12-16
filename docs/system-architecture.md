@@ -25,8 +25,10 @@ QuizElephant/
 │       └── result-view.js              # kết quả đề 50 câu
 ├── data/
 │   ├── vnr202-questions.json           # sinh từ docx
-│   └── hcm202-questions.json
+│   ├── hcm202-questions.json
+│   └── hcm202-quizlet-questions.json   # nguồn 2 của HCM, sinh từ PDF Quizlet
 ├── tools/convert-docx-to-questions-json.py
+├── tools/convert-quizlet-pdf-to-questions-json.py
 └── docs/
 ```
 
@@ -57,6 +59,7 @@ Mỗi môn 1 file, cùng schema. Web chỉ tải file của môn đang chọn.
 - `chapter`: `1 | 2 | 3 | null` (HCM luôn `null`).
 - `answers`: mảng index phương án đúng; >1 phần tử = câu nhiều đáp án.
 - `note`: ghi chú sau đáp án (vd "cả A và B đều đúng").
+- `warning` (tùy chọn): câu nguồn có vấn đề, giữ nguyên chữ; web hiện dấu `*` đỏ + dòng "Lưu ý" ngay từ đầu. Hiện chỉ nguồn Quizlet dùng (`tools/quizlet-question-warnings.json`, danh sách: `docs/plan/hcm202-quizlet-flagged-questions.txt`).
 
 ## Script chuyển đổi docx → JSON
 
@@ -79,7 +82,23 @@ Mỗi môn 1 file, cùng schema. Web chỉ tải file của môn đang chọn.
    - Chi tiết: `docs/plan/data-quality-report.md`.
 10. Ghi `data/vnr202-questions.json`, `data/hcm202-questions.json` (UTF-8). In báo cáo: số câu mỗi môn, mỗi chương, số bị loại/trùng + lý do.
 
-Kết quả mong đợi: VNR ~482 câu, HCM 423 câu.
+Kết quả thực tế: VNR 478 câu, HCM 419 câu (sau khi loại câu mâu thuẫn).
+
+## Nhiều nguồn cho 1 môn
+
+Một môn có thể có nhiều nguồn, **không gộp, không bỏ trùng chéo nguồn**. Khai báo ở `SUBJECTS[].sources` trong `js/question-bank-loader.js`. Môn có >1 nguồn thì trang chủ hiện thêm hàng chọn nguồn. Mỗi nguồn có `key` riêng, dùng làm namespace localStorage (`quizElephant.<key>.<mode>`); nguồn đầu giữ `key` = mã môn để không mất tiến độ cũ.
+
+| Môn | Nguồn | File | Số câu |
+|---|---|---|---|
+| VNR202 | Tổng hợp kì 9 (docx) | `vnr202-questions.json` | 478 |
+| HCM202 | Tổng hợp kì 9 (docx) | `hcm202-questions.json` | 419 |
+| HCM202 | Quizlet 675 câu (PDF) | `hcm202-quizlet-questions.json` | 675 |
+
+`tools/convert-quizlet-pdf-to-questions-json.py` (Python + `pymupdf`), cho PDF in từ Quizlet (2 cột):
+- Cột phải dòng chỉ có chữ cái (`A`, `c`, `AB`…) = đáp án, đánh dấu đầu thẻ. Cột trái từ đó tới thẻ sau = câu hỏi + phương án.
+- Chữ còn lại ở cột phải (vd "Kiểu hỏi khác: …") → `note`, hiện sau khi trả lời.
+- Bỏ watermark trong câu hỏi: `(NHUNG HOÀNG)`, số điện thoại. Sửa lỗi gõ nguồn: chữ Cyrillic giống Latin (`В`), thiếu dấu chấm sau chữ cái.
+- Giữ nguyên câu dù nguồn lỗi (vd thẻ chỉ có 2 phương án); file PDF không commit (`docs/*.pdf` trong `.gitignore`).
 
 ## State phiên (session)
 

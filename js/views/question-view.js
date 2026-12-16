@@ -53,7 +53,9 @@ export function renderQuestionView(root, vm, a) {
       h('div', { class: 'progress-bar', style: `width:${(vm.number / vm.total) * 100}%` })),
     vm.chips ? chipRow(vm.chips, a.onFilter) : null,
     h('article', { class: 'card' },
-      h('p', { class: 'q-text' }, q.text),
+      h('p', { class: 'q-text' }, q.warning ? h('span', { class: 'q-flag', 'aria-hidden': 'true' }, '* ') : null, q.text),
+      // flagged source problem: shown up front so the reader stays cautious (text itself is unchanged)
+      q.warning ? h('p', { class: 'q-warning' }, `* Lưu ý: ${q.warning}`) : null,
       vm.multi ? h('p', { class: 'hint' }, 'Câu có nhiều đáp án đúng: chọn tất cả đáp án đúng.') : null,
       h('div', { class: 'options', role: 'group', 'aria-label': 'Phương án' }, vm.order.map((orig, pos) => optionButton(vm, a, orig, pos))),
       vm.canCheck ? h('div', { class: 'card-actions' },

@@ -1,6 +1,6 @@
 // App bootstrap + home screen + starting sessions. Navigation between quiz screens lives in quiz-controller.js.
 import { app, persist, show, screenEl, stopTimer } from './app-context.js';
-import { SUBJECTS, loadBank } from './question-bank-loader.js';
+import { SUBJECTS, SOURCES, loadBank } from './question-bank-loader.js';
 import {
   createPracticeSession, createExamSession, indexQuestions, restoreSession,
 } from './quiz-session-state.js';
@@ -11,21 +11,25 @@ import { renderHomeView } from './views/home-view.js';
 import { confirmDialog } from './views/dialog-view.js';
 import { initController, enterSession } from './quiz-controller.js';
 
-const codes = SUBJECTS.map((s) => s.code);
-let subject = loadLastSubject(codes);
+// `subject` holds the selected SOURCE key (bank + storage namespace), e.g. 'HCM202-quizlet'.
+let subject = loadLastSubject(SOURCES.map((s) => s.key));
 let error = null;
+const subjectOf = (key) => SOURCES.find((s) => s.key === key).subject;
+const pick = (key) => { subject = key; error = null; saveLastSubject(key); renderHome(); };
 
 // Practice with no answers yet is not worth a "continue" state.
 const nonEmpty = (sum) => (sum && sum.answered > 0 ? sum : null);
 
 function renderHome() {
   stopTimer();
+  const current = SUBJECTS.find((s) => s.code === subjectOf(subject));
   renderHomeView(screenEl('home'), {
-    subjects: SUBJECTS, subject, error,
+    subjects: SUBJECTS, subjectCode: current.code, sources: current.sources, source: subject, error,
     practice: nonEmpty(summarizeSaved(subject, 'practice')),
     exam: summarizeSaved(subject, 'exam'),
   }, {
-    onSubject: (code) => { subject = code; error = null; saveLastSubject(code); renderHome(); },
+    onSubject: (code) => pick(SUBJECTS.find((s) => s.code === code).sources[0].key),
+    onSource: pick,
     onPractice: () => start('practice', false),
     onExam: () => start('exam', false),
     onNewExam: () => start('exam', true),

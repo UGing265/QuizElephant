@@ -1,9 +1,20 @@
 // Fetch + validate a subject's question bank. Relative URLs only (GitHub Pages subpath).
 
+// Each subject can have several independent sources (never merged). A source `key` identifies
+// one bank and is also the localStorage namespace; the first source keeps key = subject code
+// so progress saved before multi-source support still loads.
 export const SUBJECTS = [
-  { code: 'VNR202', file: 'data/vnr202-questions.json' },
-  { code: 'HCM202', file: 'data/hcm202-questions.json' },
+  { code: 'VNR202', sources: [
+    { key: 'VNR202', label: 'Tổng hợp kì 9', file: 'data/vnr202-questions.json' },
+  ] },
+  { code: 'HCM202', sources: [
+    { key: 'HCM202', label: 'Tổng hợp kì 9', file: 'data/hcm202-questions.json' },
+    { key: 'HCM202-quizlet', label: 'Quizlet 675 câu', file: 'data/hcm202-quizlet-questions.json' },
+  ] },
 ];
+
+/** Flat list of all sources: { key, label, file, subject }. */
+export const SOURCES = SUBJECTS.flatMap((s) => s.sources.map((src) => ({ ...src, subject: s.code })));
 
 const cache = new Map();
 
@@ -26,13 +37,14 @@ export function validateBank(data) {
   return data;
 }
 
-export async function loadBank(code) {
-  if (cache.has(code)) return cache.get(code);
-  const subject = SUBJECTS.find((s) => s.code === code);
-  if (!subject) throw new Error(`Môn không tồn tại: ${code}`);
-  const res = await fetch(subject.file);
-  if (!res.ok) throw new Error(`Không tải được ${subject.file} (HTTP ${res.status}).`);
+/** Load one source's bank by source key. */
+export async function loadBank(key) {
+  if (cache.has(key)) return cache.get(key);
+  const source = SOURCES.find((s) => s.key === key);
+  if (!source) throw new Error(`Nguồn câu hỏi không tồn tại: ${key}`);
+  const res = await fetch(source.file);
+  if (!res.ok) throw new Error(`Không tải được ${source.file} (HTTP ${res.status}).`);
   const bank = validateBank(await res.json());
-  cache.set(code, bank);
+  cache.set(key, bank);
   return bank;
 }

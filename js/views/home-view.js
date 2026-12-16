@@ -2,8 +2,9 @@
 import { h, clear } from './dom-helpers.js';
 
 /**
- * vm: { subjects:[{code,title}], subject, practice, exam (saved summary|null), error }
- * a:  { onSubject(code), onPractice(), onExam(), onNewExam() }
+ * vm: { subjects:[{code}], subjectCode, sources:[{key,label}] (of current subject), source (key),
+ *       practice, exam (saved summary|null), error }
+ * a:  { onSubject(code), onSource(key), onPractice(), onExam(), onNewExam() }
  */
 export function renderHomeView(root, vm, a) {
   clear(root);
@@ -24,7 +25,13 @@ export function renderHomeView(root, vm, a) {
     h('p', { class: 'subtitle' }, 'Ôn trắc nghiệm theo môn. Chọn môn rồi bắt đầu.'),
     h('div', { class: 'segmented', role: 'group', 'aria-label': 'Chọn môn' },
       vm.subjects.map((s) =>
-        h('button', { type: 'button', 'aria-pressed': s.code === vm.subject, onclick: () => a.onSubject(s.code) }, s.code))),
+        h('button', { type: 'button', 'aria-pressed': s.code === vm.subjectCode, onclick: () => a.onSubject(s.code) }, s.code))),
+    // second row only when the subject has more than one source (sources are never merged)
+    vm.sources.length > 1
+      ? h('div', { class: 'segmented', role: 'group', 'aria-label': 'Chọn nguồn câu hỏi' },
+        vm.sources.map((s) =>
+          h('button', { type: 'button', 'aria-pressed': s.key === vm.source, onclick: () => a.onSource(s.key) }, s.label)))
+      : null,
     vm.error ? h('div', { class: 'banner', role: 'alert' }, vm.error) : null,
     btn(practiceLabel, practiceSub, a.onPractice, false),
     btn(examLabel, examSub, a.onExam, true),
